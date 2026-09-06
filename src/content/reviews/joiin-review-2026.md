@@ -78,7 +78,6 @@ The next step is connecting data sources. Joiin lists a long lineup of accountin
 **Not for**: single-entity small businesses where native Xero reporting is sufficient; or large enterprises on legacy on-prem ERPs that need heavily customised consolidation logic.
 
 <a href="https://joiin.co/?red=toolis&utm_source=toolis&utm_medium=revshare&utm_affiliate_network=reditus" target="_blank" rel="sponsored noopener noreferrer" style="display:inline-block;background:#fbbf24;color:#0f172a;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none;margin:10px 8px 10px 0;">Start your 14-day trial (no credit card) →</a>
-<a href="https://joiin.co/?red=toolis&utm_source=toolis&utm_medium=revshare&utm_affiliate_network=reditus#pricing" target="_blank" rel="sponsored noopener noreferrer" style="display:inline-block;background:#0f172a;color:#fbbf24;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none;margin:10px 0;border:1px solid #fbbf24;">See pricing for your entity count →</a>
 
 ## Why this company is worth trusting
 
@@ -132,7 +131,7 @@ Splitting AI by tier rather than bundling it is unusual. The upside: you can tes
 
 Worth calling out: **Microsoft-certified Excel add-in**, **Joiin Connect API**, **Zapier** (Bronze Partner since August 2026), **MCP server**. Many consolidation tools assume you'll live in their UI from now on. Joiin clearly isn't trying to lock you in.
 
-💡 **The high-leverage move**: don't treat Joiin as "another dashboard." Treat it as the **data-pull and consolidation engine**. Pull merged multi-currency numbers back into your existing spreadsheet model via the Excel add-in, then use Zapier to push a copy to Slack or Google Sheets when a report is ready. You keep your existing spreadsheet logic and outsource the part that breaks most often.
+> 💡 **The high-leverage move**: don't treat Joiin as "another dashboard." Treat it as the **data-pull and consolidation engine**. Pull merged multi-currency numbers back into your existing spreadsheet model via the Excel add-in, then use Zapier to push a copy to Slack or Google Sheets when a report is ready. You keep your existing spreadsheet logic and outsource the part that breaks most often.
 
 ### 5. Failure modes — pulled from real user feedback
 

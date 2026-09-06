@@ -103,12 +103,34 @@
     text-align: center;
   }
 
+  /* Illustrations: rounded, with a low-contrast border that blends into the page */
   .prose-toolisme img {
+    @apply rounded-xl border border-ink-200/70 dark:border-ink-700/70;
     cursor: zoom-in;
-    transition: filter 0.2s ease;
+    transition: filter 0.2s ease, border-color 0.2s ease;
   }
   .prose-toolisme img:hover {
     filter: brightness(0.96);
+  }
+
+  /* Section dividers: light patterned dashed rule instead of a solid bar */
+  .prose-toolisme hr {
+    @apply my-10;
+    border: 0;
+    height: 1px;
+    background-image: repeating-linear-gradient(
+      to right,
+      rgba(15, 23, 42, 0.16) 0 8px,
+      transparent 8px 14px
+    );
+  }
+
+  .dark .prose-toolisme hr {
+    background-image: repeating-linear-gradient(
+      to right,
+      rgba(226, 232, 240, 0.2) 0 8px,
+      transparent 8px 14px
+    );
   }
 }
 

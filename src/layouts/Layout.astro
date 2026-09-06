@@ -9,6 +9,12 @@ interface Props {
 
 const { title = 'Toolisme — Smart minds leverage great tools', description = 'Honest, hands-on reviews of the best SaaS & AI tools — tested, compared, and rated for real work. Skip the trial and error.' } = Astro.props
 
+// Self-referencing canonical. Normalised to NO trailing slash so it matches the
+// site's internal links and public/sitemap.xml (Vercel serves both /about and
+// /about/, so without a canonical Google may index them as two pages).
+const canonicalPath = Astro.url.pathname.replace(/(.+?)\/+$/, '$1') || '/'
+const canonical = new URL(canonicalPath, Astro.site ?? Astro.url).href
+
 const footerNav = [
   {
     title: 'Explore',
@@ -48,9 +54,11 @@ const footerNav = [
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
+    <link rel="canonical" href={canonical} />
     <meta name="description" content={description} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
