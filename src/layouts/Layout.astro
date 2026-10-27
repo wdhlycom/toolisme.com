@@ -189,5 +189,45 @@ const footerNav = [
         </div>
       </footer>
     </div>
+    <script is:inline>
+      ;(function () {
+        // Lightbox: click any article image (.prose-toolisme img) to zoom it in
+        // a floating overlay; Esc / clicking the backdrop closes it.
+        var overlay = document.createElement('div')
+        overlay.setAttribute('aria-hidden', 'true')
+        overlay.style.cssText =
+          'position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(2,6,23,0.82);backdrop-filter:blur(6px);cursor:zoom-out;padding:24px;'
+        var img = document.createElement('img')
+        img.style.cssText =
+          'max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,0.5);'
+        overlay.appendChild(img)
+        document.body.appendChild(overlay)
+
+        function close() {
+          overlay.style.display = 'none'
+          overlay.setAttribute('aria-hidden', 'true')
+          img.src = ''
+          img.alt = ''
+          document.body.style.overflow = ''
+        }
+        overlay.addEventListener('click', close)
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && overlay.style.display === 'flex') close()
+        })
+
+        document.addEventListener('click', function (e) {
+          var target = e.target
+          if (!(target instanceof HTMLElement)) return
+          var imgEl = target.closest('.prose-toolisme img, .prose img')
+          if (!imgEl || !imgEl.getAttribute('src')) return
+          e.preventDefault()
+          img.src = imgEl.getAttribute('src')
+          img.alt = imgEl.getAttribute('alt') || ''
+          overlay.style.display = 'flex'
+          overlay.setAttribute('aria-hidden', 'false')
+          document.body.style.overflow = 'hidden'
+        })
+      })()
+    </script>
   </body>
 </html>

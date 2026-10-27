@@ -168,6 +168,28 @@ If you're weighing the Q1 Max against alternatives, these two are the most natur
 <a href="https://amzn.to/4xzfTk0" target="_blank" rel="sponsored noopener noreferrer" style="display:inline-block;background:#fbbf24;color:#0f172a;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none;margin:8px 0;">🚀 Check Keychron Q1 Max Price on Amazon →</a>
 </div>
 
+## FAQ
+
+**Is the Keychron Q1 Max good for Mac?**
+
+Yes — that's Keychron's founding niche. A physical Mac/Windows toggle plus two keycap sets make switching between systems nearly frictionless, and "seamless Mac/Windows switching" is one of the most upvoted points across ~150 aggregated Amazon reviews.
+
+**Is the Q1 Max wireless?**
+
+Yes, tri-mode: 2.4GHz (1000Hz), Bluetooth 5.1, and USB-C wired. The 2.4GHz dongle is the reliable one; Bluetooth polls at only 90Hz and can lag in busy wireless environments.
+
+**Do I need a wrist rest?**
+
+Effectively yes. The Q1 Max is tall — 22.6mm front / 35.8mm back — and reviewers consistently call a wrist rest mandatory to avoid strain. If you're coming from a low-profile board and won't add one, this height alone may be a dealbreaker.
+
+**Are the stock switches any good?**
+
+They're serviceable but not peak. The Gateron Jupiter switches (and basic browns on cheaper boards) feel "mushy" to keen typists, and the community's most-recommended first mod is swapping in a Cherry-profile PBT keycap set. Hot-swap sockets make this easy.
+
+**What's the difference between K, V, and Q series?**
+
+K = entry wireless with plastic case; V = budget custom (plastic, but keeps gasket + hot-swap + QMK/VIA); Q = flagship all-aluminum. The Q1 Max is the aluminum flagship; the V1 Max gives most of the same core traits at roughly 60% of the price.
+
 ## Verdict
 
 The Keychron Q1 Max is a clearly-positioned board: it puts what used to be niche, tinkery custom-keyboard experience into ordinary users' hands at production scale. For Mac/Windows dual users who want all-aluminum gasket feel and don't want to DIY, it's the fuss-free flagship choice.

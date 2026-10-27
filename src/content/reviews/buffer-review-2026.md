@@ -199,6 +199,28 @@ Buffer's Trustpilot score is a rough **2.1/5 (93 reviews)** — a loud contrast 
 
 ---
 
+## FAQ
+
+**Is Buffer free to use?**
+
+Yes. The free plan gives you 3 channels with 10 scheduled posts each, plus the AI assistant — no credit card required. It's a genuinely useful long-term free tier, not a stripped demo.
+
+**Does Buffer require a credit card for the trial?**
+
+No. The 14-day free trial on paid plans needs no card, and when it ends your account drops back to Free automatically — nothing gets charged unless you opt in.
+
+**What platforms does Buffer support?**
+
+Instagram, Facebook, X, LinkedIn, TikTok, Pinterest, YouTube (including Shorts), Threads, Bluesky, Mastodon and Google Business Profile — the widest coverage in its class.
+
+**Why is Buffer's Trustpilot rating so low?**
+
+Trustpilot sits at 2.1/5 (93 reviews) versus G2's 4.3/5, and the negative threads cluster around intermittent failed or duplicate posts, dropped account connections, and slow support. The risk is intermittent, not universal — but for anything time-critical, verify after the scheduled time.
+
+**Who should NOT use Buffer?**
+
+Teams that need social listening, competitor tracking, or deep analytics; operators managing 8+ channels (per-channel billing climbs fast); and brands that live on detailed cross-channel reports.
+
 ## Transparency & Sources
 
 *Hands-on: we registered for the 14-day free trial, connected three social channels (Instagram / TikTok / LinkedIn) and reviewed the fresh-account dashboard; we did not queue a real campaign, and did not use the AI assistant, Analytics, the Engagement Inbox or Start Page. Research: aggregated from Buffer's official feature and pricing pages (verified August 2026), G2 (4.3/5, 1,000+ reviews), Capterra (4.5/5, 4,800+ reviews), Trustpilot (2.1/5, 93 reviews) and Reddit discussions — all collected August 2026. Every "users report" claim is cross-checked across at least two of those sources; prices and ratings are real, not invented. Affiliate links: see our [disclosure](/disclosure).*
@@ -225,4 +247,4 @@ Buffer's Trustpilot score is a rough **2.1/5 (93 reviews)** — a loud contrast 
 
 ---
 
-**P.S.** Buffer handles one link of the cold-email chain — actually, no, it doesn't. This one is for social scheduling. But it does sit in a series: if you're building out the whole creator stack, the Snov.io review (finding leads) and the Woodpecker review (sending sequences) are already live, and we'll link them here the moment they're published.
+**P.S.** Buffer is the social-scheduling link of the creator stack, not the outreach link — the other two legs are covered separately. If you're building out the whole creator workflow, our [Snov.io review](/reviews/software/snovio-review-2026) (finding the leads) and [Woodpecker review](/reviews/software/woodpecker-review-2026) (sending the sequences) are both live now.

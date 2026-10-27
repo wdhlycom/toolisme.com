@@ -150,6 +150,28 @@ If you teach, train, host events, or run team meetings — this is the one. No h
 
 <div id="ahaslides-decision-matrix"></div>
 
+## FAQ
+
+**Is AhaSlides really free?**
+
+Yes — the Free plan covers 50 participants per event, with no credit card and unlimited events. You only pay when you need more than 50 participants per session or want advanced features like branding and unlimited AI.
+
+**Does the audience need to install an app?**
+
+No. Participants join by scanning a QR code or entering a short link in any phone browser. No app, no signup, no training.
+
+**How does AhaSlides compare to Mentimeter on price?**
+
+AhaSlides starts at $7.95/mo (annual) with monthly billing available; Mentimeter's paid plans are yearly-only and start higher. AhaSlides also counts its 50-person free tier per event, while Mentimeter counts per month.
+
+**Can I use it inside PowerPoint or Google Slides?**
+
+Yes. AhaSlides plugs into PowerPoint, Google Slides, Teams, and Zoom, and every integration is free on every plan — including the free tier.
+
+**What's the biggest limitation to know?**
+
+The free tier hard-caps at 50 participants per event — past that, people simply can't join. Teachers should use the Edu plans ($2.95–$7.65/mo); conference hosts should go Pro (2,500 participants).
+
 ## How we wrote this (method & sources)
 
 This review is **research-based, not hands-on**: we did not run AhaSlides on a live event of our own. We aggregated real-user feedback from G2 (4.6/5), Capterra, Reddit, and the official feature docs, and verified pricing against ahaslides.com/pricing in August 2026. Prices and plan limits change; confirm the live numbers on the official site before buying.
