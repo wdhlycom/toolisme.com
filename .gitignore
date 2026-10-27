@@ -45,3 +45,7 @@ npm-bg2.log
 npm-install.log
 npm-out.log
 install_dry.log
+
+# Local pivot working files (not site source)
+.backup-eeat-pivot/
+eeat-pivot-plan.md

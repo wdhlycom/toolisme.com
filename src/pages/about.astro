@@ -17,33 +17,33 @@ const milestones = [
     year: '2023',
     title: 'The time tax',
     description:
-      'Our founder kept paying the same tax — weeks lost testing, comparing, and switching between tools that all promised to save time. That frustration became the seed of Toolisme.',
+      'Our founder kept paying the same tax — weeks lost comparing, evaluating, and switching between tools that all promised to save time. That frustration became the seed of Toolisme.',
   },
   {
     year: '2024',
-    title: 'The review lab',
+    title: 'The research studio',
     description:
-      'Those real-world tests and hard-won insights were organized into a personal lab: minimalist, self-funded, and ruthlessly honest about what works and what does not.',
+      'Those hard-won insights were organized into a personal research studio: minimalist, self-funded, and ruthlessly honest about what works and what does not.',
   },
   {
     year: '2025',
     title: 'Toolisme, for everyone',
     description:
-      'We opened the lab to the public — a warm, efficient harbor in a cluttered software market, built to help you find the tools that actually fit.',
+      'We opened the studio to the public — a warm, efficient harbor in a cluttered software market, built to help you find the tools that actually fit.',
   },
 ]
 
 const testingPrinciples = [
   {
-    title: 'Self-funded testing',
+    title: 'Self-funded research',
     description:
-      'We buy every tool ourselves and use it long-term, just like a regular user. No vendor "paid praise," no sponsored scores.',
+      'We research every tool ourselves, drawing on official docs and real user reports — not vendor "paid praise" or sponsored scores.',
     icon: 'FlaskConical',
   },
   {
     title: 'Zero client data',
     description:
-      'When we test SaaS and digital tools, we never use real customer or reader data — only our own mock data and internal files. Your privacy stays respected.',
+      'When we research SaaS and digital tools, we never use real customer or reader data — only publicly available information. Your privacy stays respected.',
     icon: 'ShieldCheck',
   },
   {
@@ -55,7 +55,7 @@ const testingPrinciples = [
   {
     title: 'Affiliate transparency',
     description:
-      'Some links earn us a small commission. It never influences our ratings, and every cent goes back into testing the next batch of tools.',
+      'Some links earn us a small commission. It never influences our scores, and every cent goes back into researching the next batch of tools.',
     icon: 'BadgeCheck',
   },
 ]
@@ -63,12 +63,12 @@ const testingPrinciples = [
 const iconMap = { FlaskConical, ShieldCheck, Feather, BadgeCheck }
 import Layout from '@/layouts/Layout.astro'
 ---
-<Layout title="About Toolisme — We test tools so you don't have to" description="Toolisme is an independent review lab built on one idea — helping you stop wasting time choosing tools through real, self-funded testing, not hype.">
+<Layout title="About Toolisme — We do the research so you don't have to" description="Toolisme is an independent research studio built on one idea — helping you stop wasting time choosing tools through careful, sourced research, not hype.">
 
 <PageHeader
   eyebrow="About Toolisme"
-  title="We test tools so you don't have to"
-  description="Toolisme is an independent review lab built on one idea — helping you stop wasting time choosing tools through real, self-funded testing, not hype."
+  title="We do the research so you don't have to"
+  description="Toolisme is an independent research studio built on one idea — helping you stop wasting time choosing tools through careful, sourced research, not hype."
   breadcrumbs={[{ label: 'About' }]}
 />
 
@@ -77,16 +77,16 @@ import Layout from '@/layouts/Layout.astro'
   <div class="prose-toolisme">
     <h2>Our story</h2>
     <p>
-      Hello, fellow traveler. Welcome to Toolisme. Unlike the cold, robotic "best software" lists scattered across the web, this is a personal lab — built on one stubborn mission: helping you stop wasting time choosing tools.
+      Hello, fellow traveler. Welcome to Toolisme. Unlike the cold, robotic "best software" lists scattered across the web, this is a personal research studio — built on one stubborn mission: helping you stop wasting time choosing tools.
     </p>
     <p>
-      The idea was born from my own frustration. I'm not a hardcore geek who loves tinkering with code; I just hold very high standards for the software I use, and I love minimalism and efficiency. Over the years, chasing SaaS and everyday tools that actually save time, I felt like a guinea pig — burning far too much precious time just testing, comparing, and switching. So I decided: let me be the one to trial and error, so you can simply take the results and run.
+      The idea was born from my own frustration. I'm not a hardcore geek who loves tinkering with code; I just hold very high standards for the software I use, and I love minimalism and efficiency. Over the years, chasing SaaS and everyday tools that actually save time, I felt like a guinea pig — burning far too much precious time just comparing and switching. So I decided: let me be the one to do the research, so you can simply take the results and run.
     </p>
     <p>
-      Our philosophy is simple — "If It Exists, It Has a Reason." Every tool that survives today's brutal market exists for a reason and has its own strength. It's almost impossible to crown one tool as objectively "the best"; what's perfect for someone else may be a tedious burden for you. That's why we stay strictly pragmatic: we never chase the latest hyped release, and we dissect each tool through hands-on, subjective testing to show you the real pros and cons.
+      Our philosophy is simple — "If It Exists, It Has a Reason." Every tool that survives today's brutal market exists for a reason and has its own strength. It's almost impossible to crown one tool as objectively "the best"; what's perfect for someone else may be a tedious burden for you. That's why we stay strictly pragmatic: we never chase the latest hyped release, and we dissect each tool through careful, sourced research to show you the real pros and cons.
     </p>
     <p>
-      And here's the promise that keeps us honest: when you buy through some of our links we may earn a small commission — but the moment we recommended a subpar tool just for the money, we'd betray Toolisme's whole purpose and lose you. Those cents go straight back into testing the next batch of tools. We don't define what's best. We help you find what's best for you.
+      And here's the promise that keeps us honest: when you buy through some of our links we may earn a small commission — but the moment we recommended a subpar tool just for the money, we'd betray Toolisme's whole purpose and lose you. Those cents go straight back into researching the next batch of tools. We don't define what's best. We help you find what's best for you.
     </p>
   </div>
 </section>
@@ -94,10 +94,10 @@ import Layout from '@/layouts/Layout.astro'
 {/* How we work */}
 <section class="border-y border-ink-200/70 bg-white py-20 dark:border-ink-700/70 dark:bg-ink-950">
   <div class="container-page">
-    <p class="eyebrow mb-3 text-center">Our testing promise</p>
-    <h2 class="section-title text-center">How we test</h2>
+    <p class="eyebrow mb-3 text-center">Our research promise</p>
+    <h2 class="section-title text-center">How we research</h2>
     <p class="mx-auto mt-4 max-w-xl text-center text-ink-600 text-pretty dark:text-ink-300">
-      The same principles guide every review, so you always know what went into a score.
+      The same principles guide every piece, so you always know what went into a score.
     </p>
 
     <div class="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -152,12 +152,12 @@ import Layout from '@/layouts/Layout.astro'
 {/* CTA */}
 <section class="border-t border-ink-200/70 bg-ink-50 py-16 dark:border-ink-700/70 dark:bg-ink-900">
   <div class="container-page text-center">
-    <h2 class="section-title">Meet the people behind the reviews</h2>
+    <h2 class="section-title">Meet the people behind the research</h2>
     <p class="mx-auto mt-4 max-w-lg text-ink-600 text-pretty dark:text-ink-300">
       A small, independent team of writers, researchers, and developers.
     </p>
-    <a href="/editorial-team" class="btn-primary mt-8">
-      View the editorial team
+    <a href="/author/holive" class="btn-primary mt-8">
+      Meet the author
       <ArrowRight class="h-4 w-4" />
     </a>
   </div>

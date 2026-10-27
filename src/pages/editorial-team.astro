@@ -14,32 +14,32 @@ const iconMap = { FlaskConical, ClipboardCheck, BadgeCheck, RefreshCw }
 const reviewSteps = [
   {
     step: '01',
-    title: 'We use the tool',
+    title: 'We research',
     description:
-      "A reviewer spends at least one week using the tool for real tasks where possible. For tools we couldn't test directly, we aggregate and cite real user reports and label them as such.",
+      'Every tool is researched through official documentation, published pricing, and sourced user reports from public reviews and communities — each claim tied to its source.',
   },
   {
     step: '02',
     title: 'We score it',
     description:
-      'Each tool is scored on features, ease of use, output quality, value, and support. The rubric is the same across every review.',
+      'Each tool is scored on features, ease of use, output quality, value, and support. The framework is the same across every piece.',
   },
   {
     step: '03',
     title: 'We publish and update',
     description:
-      'The review goes live with pros, cons, pricing, and a rating. We re-test when there is a major update or at least every six months.',
+      'The piece goes live with pros, cons, pricing, and a score. We revisit it when there is a major update or at least every six months.',
   },
 ]
 import Layout from '@/layouts/Layout.astro'
 ---
-<Layout title="Editorial Team — Toolisme" description="A small, independent team of writers, researchers, and developers who believe AI tools deserve honest, hands-on reviews.">
+<Layout title="About the Author — Toolisme" description="Toolisme is researched, written, and checked by one person — Holive Hu, its founder and editor.">
 
 <PageHeader
-  eyebrow="The people"
-  title="Editorial Team"
-  description="A small, independent team of writers, researchers, and developers who believe AI tools deserve honest, hands-on reviews."
-  breadcrumbs={[{ label: 'Editorial Team' }]}
+  eyebrow="The author"
+  title="About the Author"
+  description="Toolisme is researched, written, and checked by one person — Holive Hu, its founder and editor."
+  breadcrumbs={[{ label: 'About the Author' }]}
   borderless={true}
 />
 
@@ -102,10 +102,10 @@ import Layout from '@/layouts/Layout.astro'
   <div class="container-page">
     <div class="mx-auto max-w-2xl text-center">
       <p class="eyebrow mb-3">Our standards</p>
-      <h2 class="section-title">How the team works</h2>
+      <h2 class="section-title">How I work</h2>
       <p class="mt-4 text-ink-600 text-pretty dark:text-ink-300">
-        Every reviewer follows the same editorial guidelines. These are the
-        principles that keep our reviews honest.
+        Every piece follows the same editorial guidelines. These are the
+        principles that keep the site honest.
       </p>
     </div>
 
@@ -132,8 +132,8 @@ import Layout from '@/layouts/Layout.astro'
 
 {/* Review process steps */}
 <section class="container-page py-20">
-  <p class="eyebrow mb-3">Behind every review</p>
-  <h2 class="section-title">Our review process</h2>
+  <p class="eyebrow mb-3">Behind every piece</p>
+  <h2 class="section-title">My research process</h2>
 
   <div class="mt-12 grid gap-6 lg:grid-cols-3">
     {reviewSteps.map((item) => (
@@ -155,11 +155,11 @@ import Layout from '@/layouts/Layout.astro'
   <div class="container-page">
     <Mail class="mx-auto h-10 w-10 text-accent-400" />
     <h2 class="mt-4 font-serif text-3xl font-medium tracking-tight">
-      Want to join the team?
+      Want to suggest a tool or correction?
     </h2>
     <p class="mx-auto mt-3 max-w-lg text-ink-300 text-pretty">
-      We are always looking for reviewers who love testing new tools and writing
-      honest assessments.
+      I read every message. If a tool changed, or I got something wrong, tell me —
+      I update the piece and date the change.
     </p>
     <a
       href="/about#contact"

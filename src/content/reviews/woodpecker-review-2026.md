@@ -24,7 +24,7 @@ whoShouldSkip: "Teams that want maximum volume at the lowest per-email cost, or 
 keyAdvantage: "Domain safety as the default — unlimited inboxes + free warm-up + deliverability monitor"
 editorsPick: false
 featured: false
-author: "Annie Cole"
+author: "Holive Hu"
 ctaLabel: "Start Your 14-Day Free Trial (No Credit Card)"
 ---
 

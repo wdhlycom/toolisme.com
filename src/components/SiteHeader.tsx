@@ -7,6 +7,7 @@ type NavLinkItem = { to: string; label: string; children?: NavChild[] }
 const navLinks: NavLinkItem[] = [
   { to: '/', label: 'Home' },
   { to: '/guides', label: 'Guides' },
+  { to: '/checklists', label: 'Checklists' },
   {
     to: '/comparisons',
     label: 'Comparisons',
@@ -28,7 +29,6 @@ const navLinks: NavLinkItem[] = [
     ],
   },
   { to: '/methodology', label: 'Methodology' },
-  { to: '/editorial-team', label: 'Editorial Team' },
   { to: '/about', label: 'About' },
 ]
 

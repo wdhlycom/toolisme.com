@@ -7,7 +7,7 @@ interface Props {
   description?: string
 }
 
-const { title = 'Toolisme — Smart minds leverage great tools', description = 'Honest, hands-on reviews of the best SaaS & AI tools — tested, compared, and rated for real work. Skip the trial and error.' } = Astro.props
+const { title = 'Toolisme — Smart minds leverage great tools', description = 'We research, compare, and organize the best SaaS & AI tools — so you can pick the right one without the trial-and-error.' } = Astro.props
 
 // Self-referencing canonical. Normalised to NO trailing slash so it matches the
 // site's internal links and public/sitemap.xml (Vercel serves both /about and
@@ -20,11 +20,13 @@ const footerNav = [
     title: 'Explore',
     links: [
       { to: '/', label: 'Home' },
+      { to: '/guides', label: 'Guides' },
+      { to: '/checklists', label: 'Checklists' },
+      { to: '/comparisons', label: 'Comparisons' },
       { to: '/reviews/software', label: 'Software' },
       { to: '/reviews/creators', label: 'Creators' },
       { to: '/reviews/security', label: 'Security' },
       { to: '/reviews/hardware', label: 'Hardware' },
-      { to: '/guides', label: 'Guides' },
       { to: '/guestbook', label: 'Guestbook' },
     ],
   },
@@ -32,7 +34,7 @@ const footerNav = [
     title: 'Company',
     links: [
       { to: '/about', label: 'About Us' },
-      { to: '/editorial-team', label: 'Editorial Team' },
+      { to: '/author/holive', label: 'Author' },
       { to: '/methodology', label: 'Methodology' },
       { to: '/about#contact', label: 'Contact' },
     ],
