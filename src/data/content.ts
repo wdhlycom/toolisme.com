@@ -173,63 +173,18 @@ export interface AuthorDetail {
 export const authorDetails: AuthorDetail[] = [
   {
     slug: 'holive',
-    name: 'Holive',
+    name: 'Holive Hu',
     role: 'Founder & Editor-in-Chief',
-    location: 'Austin, Texas, USA',
+    location: 'Remote',
     avatar: '/avatars/holive.jpg',
     about:
-      "Holive is the founder and editor-in-chief of Toolisme. Before starting the site, he was a product manager at two SaaS startups, where he spent countless hours comparing tools for his own teams. He launched Toolisme to spare other teams that same trial and error. Today he sets the site's editorial standards and owns the review methodology every reviewer follows.",
-    expertise: ['SaaS selection', 'productivity tools', 'review methodology', 'affiliate transparency'],
+      "Holive Hu is the founder and editor of Toolisme. He built the site to spare other teams the trial-and-error of choosing software. Every guide, comparison, and checklist on Toolisme is researched, written, and checked by him.",
+    expertise: ['SaaS selection', 'productivity tools', 'research methodology', 'affiliate transparency'],
     howIWork:
-      "I don't personally test every tool. Instead I define the hands-on testing standard, review each published piece for accuracy, and keep our scoring rubric honest. Every review on Toolisme runs through me before it goes live.",
-    sameAs: ['https://x.com/soyricher'],
-    socials: [{ label: 'X', url: 'https://x.com/soyricher' }],
-    disclosure: 'Content on Toolisme is reviewed by the editorial team. See our Affiliate Disclosure.',
-  },
-  {
-    slug: 'annie-cole',
-    name: 'Annie Cole',
-    role: 'Lead Reviewer & Software Editor',
-    location: 'Toronto, Ontario, Canada',
-    avatar: '/avatars/annie-cole.jpg',
-    about:
-      "Annie Cole leads Toolisme's Software category. With a background in content marketing and journalism, she built the scoring rubric used across all reviews and has hands-on tested 40+ SaaS tools. She focuses on project management, CRM, and AI writing assistants.",
-    expertise: ['SaaS reviews', 'scoring rubric', 'project management tools', 'AI writing tools'],
-    howIWork:
-      "Where I can, I spend at least one week using each tool inside a real workflow — not a demo account. For tools I couldn't test directly, I aggregate and cite real user reports from public reviews and communities, and I note exactly where it helps or falls short. Everything is scored against our published rubric.",
-    sameAs: ['https://x.com/soywhale'],
-    socials: [{ label: 'X', url: 'https://x.com/soywhale' }],
-    disclosure: 'Content on Toolisme is reviewed by the editorial team. See our Affiliate Disclosure.',
-  },
-  {
-    slug: 'trueer',
-    name: 'Trueer Quinn',
-    role: 'Creators & Hardware Editor',
-    location: 'Melbourne, Victoria, Australia',
-    avatar: '/avatars/trueer-quinn.jpg',
-    about:
-      "Trueer is our Creators & Hardware Editor. A visual artist turned tech reviewer, he brings a creator's perspective to video, audio, and hardware reviews. His creative work has appeared in three digital art exhibitions.",
-    expertise: ['video editing tools', 'podcast/audio tools', 'creator hardware', 'creator workflows'],
-    howIWork:
-      "Where possible I test every tool inside a real creator project — cutting an actual video, recording a podcast episode, or running a live stream — rather than ticking feature boxes. When I can't run a tool myself, I combine hands-on checks with sourced user feedback from creator communities and label which is which. If it doesn't survive a real deadline, it doesn't score well.",
-    sameAs: ['https://x.com/trueer9'],
-    socials: [{ label: 'X', url: 'https://x.com/trueer9' }],
-    disclosure: 'Content on Toolisme is reviewed by the editorial team. See our Affiliate Disclosure.',
-  },
-  {
-    slug: 'bill-hartman',
-    name: 'Bill Hartman',
-    role: 'Security Editor & Researcher',
-    location: 'Manchester, United Kingdom',
-    avatar: '/avatars/bill-hartman.jpg',
-    about:
-      "Bill Hartman tests and researches privacy tools and online security. He runs Toolisme's annual security survey and writes the deep-dive VPN comparisons that keep our recommendations honest. Every claim links to primary sources — vendor docs and independent audits.",
-    expertise: ['VPNs', 'password managers', 'privacy browsers', 'security awareness'],
-    howIWork:
-      "For each tool I set it up and use it hands-on where I can — configuring the VPN, running speed and leak tests, reading the provider's audit report — then verify every claim against primary sources. Where I can't test directly, I aggregate and cite real user reports and label them as such. I never promise absolute protection; I report what the evidence shows.",
-    sameAs: ['https://x.com/0xtogoo'],
-    socials: [{ label: 'X', url: 'https://x.com/0xtogoo' }],
-    disclosure: 'Content on Toolisme is reviewed by the editorial team. See our Affiliate Disclosure.',
+      "I research every tool through official documentation, published pricing, and sourced user reports from public reviews and communities — and I say which source backs each claim. Every piece on Toolisme goes through me before it goes live.",
+    sameAs: ['https://x.com/HoliveHu'],
+    socials: [{ label: 'X', url: 'https://x.com/HoliveHu' }],
+    disclosure: 'Content on Toolisme is written and checked by Holive Hu. See our Affiliate Disclosure.',
   },
 ]
 
@@ -238,88 +193,18 @@ export const getAuthor = (id: string): AuthorDetail | undefined =>
 
 export const teamMembers: TeamMember[] = [
   {
-    name: 'Holive',
+    name: 'Holive Hu',
     slug: 'holive',
     role: 'Founder & Editor-in-Chief',
-    bio: "Holive is the founder and editor-in-chief of Toolisme. Before starting the site, he was a product manager at two SaaS startups, where he spent countless hours comparing tools for his own teams. He launched Toolisme to spare other teams that same trial and error. Today he sets the site's editorial standards and owns the review methodology every reviewer follows.",
-    location: 'Austin, Texas, USA',
-    initials: 'HO',
+    bio: "Holive Hu is the founder and editor of Toolisme. He built the site to spare other teams the trial-and-error of choosing software. Every guide, comparison, and checklist on Toolisme is researched, written, and checked by him.",
+    location: 'Remote',
+    initials: 'HH',
     accentClass: 'bg-accent-100 text-accent-800',
     avatar: '/avatars/holive.jpg',
     socials: [
-      { label: 'X', url: 'https://x.com/soyricher' },
+      { label: 'X', url: 'https://x.com/HoliveHu' },
     ],
     authorPage: true,
-  },
-  {
-    name: 'Annie Cole',
-    slug: 'annie-cole',
-    role: 'Lead Reviewer & Software Editor',
-    bio: "Annie Cole leads Toolisme's Software category. With a background in content marketing and journalism, she built the scoring rubric used across all reviews and has hands-on tested 40+ SaaS tools. She focuses on project management, CRM, and AI writing assistants.",
-    location: 'Toronto, Ontario, Canada',
-    initials: 'AC',
-    accentClass: 'bg-sage-100 text-sage-800',
-    avatar: '/avatars/annie-cole.jpg',
-    socials: [
-      { label: 'X', url: 'https://x.com/soywhale' },
-    ],
-    authorPage: true,
-  },
-  {
-    name: 'Trueer Quinn',
-    slug: 'trueer',
-    role: 'Creators & Hardware Editor',
-    bio: "Trueer is our Creators & Hardware Editor. A visual artist turned tech reviewer, he brings a creator's perspective to video, audio, and hardware reviews. His creative work has appeared in three digital art exhibitions.",
-    location: 'Melbourne, Victoria, Australia',
-    initials: 'TQ',
-    accentClass: 'bg-sand-100 text-sand-800',
-    avatar: '/avatars/trueer-quinn.jpg',
-    socials: [
-      { label: 'X', url: 'https://x.com/trueer9' },
-    ],
-    authorPage: true,
-  },
-  {
-    name: 'Bill Hartman',
-    slug: 'bill-hartman',
-    role: 'Security Editor & Researcher',
-    bio: "Bill Hartman tests and researches privacy tools and online security. He runs Toolisme's annual security survey and writes the deep-dive VPN comparisons that keep our recommendations honest. Every claim links to primary sources — vendor docs and independent audits.",
-    location: 'Manchester, United Kingdom',
-    initials: 'BH',
-    accentClass: 'bg-ink-100 text-ink-800',
-    avatar: '/avatars/bill-hartman.jpg',
-    socials: [
-      { label: 'X', url: 'https://x.com/0xtogoo' },
-    ],
-    authorPage: true,
-  },
-  {
-    name: 'James Calder',
-    slug: 'james-calder',
-    role: 'Developer & Data Engineer',
-    bio: 'James Calder keeps the Toolisme database running. He built our tool comparison engine and the search infrastructure that powers the site, so the numbers you see in comparisons stay current.',
-    location: 'Vancouver, British Columbia, Canada',
-    initials: 'JC',
-    accentClass: 'bg-accent-100 text-accent-800',
-    avatar: '/avatars/james-calder.jpg',
-    socials: [
-      { label: 'GitHub', url: 'https://www.github.com/wdhlycom' },
-    ],
-    authorPage: false,
-  },
-  {
-    name: 'Sofia Bennett',
-    slug: 'sofia-bennett',
-    role: 'Community & Partnerships',
-    bio: 'Sofia Bennett manages Community & Partnerships. She handles reader feedback, the guestbook, and our relationships with tool makers — and is the person to reach if you want to suggest a tool for review.',
-    location: 'Sydney, New South Wales, Australia',
-    initials: 'SB',
-    accentClass: 'bg-sage-100 text-sage-800',
-    avatar: '/avatars/sofia-bennett.jpg',
-    socials: [
-      { label: 'Email', url: 'mailto:master@toolisme.com' },
-    ],
-    authorPage: false,
   },
 ]
 
@@ -331,15 +216,15 @@ export interface EditorialValue {
 
 export const editorialValues: EditorialValue[] = [
   {
-    title: 'Hands-on testing',
+    title: 'Sourced research',
     description:
-      'Every tool is tested hands-on where we have access. Where we can\'t run a tool ourselves, we combine documented testing with sourced user feedback from public reviews and communities — and we say which is which.',
+      'Every piece is built from official documentation, published pricing, and sourced user feedback from public reviews and communities — and we say which source backs each claim.',
     icon: 'FlaskConical',
   },
   {
     title: 'Clear scoring',
     description:
-      'Each review uses a published rubric covering features, ease of use, output quality, value, and support. You can see exactly how we arrived at a score.',
+      'Each comparison uses a published framework covering features, ease of use, output quality, value, and support. You can see exactly how we arrived at a score.',
     icon: 'ClipboardCheck',
   },
   {
@@ -351,7 +236,7 @@ export const editorialValues: EditorialValue[] = [
   {
     title: 'Reader corrections',
     description:
-      'Tools change fast. If we get something wrong or a tool updates, readers flag it and we update the review. Every correction is dated.',
+      'Tools change fast. If we get something wrong or a tool updates, readers flag it and we update the piece. Every correction is dated.',
     icon: 'RefreshCw',
   },
 ]

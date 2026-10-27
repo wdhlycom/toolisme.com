@@ -15,7 +15,7 @@ cons:
   - Output quality depends heavily on your input selfies
 pricing: "$29–$79 one-time"
 url: "https://www.headshotpro.com/?via=toolisme"
-author: "Annie Cole"
+author: "Holive Hu"
 date: "2026-08-12"
 readTime: 12
 bestFor: Anyone choosing an AI headshot tool — HR teams, solo founders, and executives

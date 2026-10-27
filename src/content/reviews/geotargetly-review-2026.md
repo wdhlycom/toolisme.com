@@ -6,7 +6,7 @@ category: "software"
 subcategory: "Geo-targeting & Localization"
 tagline: "One line of JS, a localized storefront for every country"
 date: "2026-08-16"
-author: "Annie Cole"
+author: "Holive Hu"
 rating: 4.5
 editorsPick: false
 summary: "Geo Targetly is the fastest route to a localized storefront: one line of JS and your visitors automatically see their own language, currency, and country-specific offers — plus you can block the traffic you don't want. From $9/month billed annually, 14-day free trial, no card required."

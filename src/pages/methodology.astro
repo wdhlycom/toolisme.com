@@ -17,9 +17,9 @@ import RubricTable from '@/components/RubricTable'
 
 const TOC_SECTIONS = [
   { id: 'mission', label: 'Our Mission', icon: 'Target' },
-  { id: 'selection', label: 'How We Choose What to Review', icon: 'Filter' },
-  { id: 'testing', label: 'How We Test', icon: 'FlaskConical' },
-  { id: 'rubric', label: 'Our Rating Rubric', icon: 'ClipboardList' },
+  { id: 'selection', label: 'How We Choose What to Cover', icon: 'Filter' },
+  { id: 'testing', label: 'How We Research', icon: 'FlaskConical' },
+  { id: 'rubric', label: 'Our Scoring Framework', icon: 'ClipboardList' },
   { id: 'scoring-formula', label: 'How the Final Score is Calculated', icon: 'Calculator' },
   { id: 'affiliate-disclosure', label: 'Affiliate Disclosure', icon: 'BadgeDollarSign' },
   { id: 'independence', label: 'Independence & Corrections', icon: 'ShieldCheck' },
@@ -28,12 +28,12 @@ const TOC_SECTIONS = [
 ]
 
 const RUBRIC_DIMENSIONS = [
-  { dimension: 'Features', weight: 25, description: 'Does it do the job, and do the headline capabilities actually work?' },
-  { dimension: 'Ease of Use', weight: 20, description: 'Setup, onboarding, and daily friction.' },
+  { dimension: 'Features', weight: 25, description: 'Do the documented capabilities actually do the job?' },
+  { dimension: 'Ease of Use', weight: 20, description: 'Setup, onboarding, and daily friction, based on documented workflows and user reports.' },
   { dimension: 'Pricing & Value', weight: 20, description: 'What you get for the money, across plans, not just the cheapest tier.' },
-  { dimension: 'Customer Support', weight: 15, description: 'Response speed and resolution quality from tickets we file ourselves.' },
-  { dimension: 'Security & Privacy', weight: 10, description: 'Data handling, encryption, and policy transparency.' },
-  { dimension: 'Integrations', weight: 10, description: 'How well it fits the rest of your stack.' },
+  { dimension: 'Customer Support', weight: 15, description: 'Response speed and resolution quality reported by real users.' },
+  { dimension: 'Security & Privacy', weight: 10, description: 'Data handling, encryption, and policy transparency, from vendor docs and audits.' },
+  { dimension: 'Integrations', weight: 10, description: 'How well it fits the rest of your stack, based on documented integrations.' },
 ]
 
 const CONTACT_EMAILS = [
@@ -62,7 +62,7 @@ const jsonLd = {
       '@id': 'https://toolisme.com/#organization',
       name: 'Toolisme',
       description:
-        'An independent review site that tests SaaS, AI, creator, security, and hardware tools hands-on where possible, and otherwise aggregates cited user feedback — always scored against a published rubric and clearly labeled. Reader-supported through affiliate commissions — no pay-for-play reviews.',
+        'An independent research site that compares SaaS, AI, creator, security, and hardware tools using official documentation, published pricing, and sourced user feedback — always scored against a published framework and clearly labeled. Reader-supported through affiliate commissions — no pay-for-play recommendations.',
       url: 'https://toolisme.com',
       sameAs: [
         'https://twitter.com/toolisme',
@@ -73,23 +73,23 @@ const jsonLd = {
     {
       '@type': 'AboutPage',
       '@id': 'https://toolisme.com/methodology#aboutpage',
-      name: 'How We Review',
+      name: 'How We Research',
       description:
-        'How Toolisme selects, tests, and scores SaaS, AI, creator, security, and hardware tools. Our editorial standards, scoring rubric, and affiliate disclosure.',
+        'How Toolisme selects, researches, and scores SaaS, AI, creator, security, and hardware tools. Our editorial standards, scoring framework, and affiliate disclosure.',
       about: { '@id': 'https://toolisme.com/#organization' },
       isPartOf: { '@id': 'https://toolisme.com/#website' },
     },
     {
       '@type': 'WebPage',
       '@id': 'https://toolisme.com/methodology#webpage',
-      name: 'How We Review',
+      name: 'How We Research',
       url: 'https://toolisme.com/methodology',
       description:
-        'Toolisme editorial methodology: tool selection criteria, hands-on testing process, six-dimension scoring rubric, weighted score formula, affiliate disclosure, and corrections policy.',
+        'Toolisme editorial methodology: selection criteria, research process, six-dimension scoring framework, weighted score formula, affiliate disclosure, and corrections policy.',
       isPartOf: { '@id': 'https://toolisme.com/#website' },
       about: { '@id': 'https://toolisme.com/#organization' },
-      lastReviewedBy: { '@type': 'Organization', '@id': 'https://toolisme.com/#editorial-team', name: 'Toolisme Editorial Team' },
-      reviewedBy: { '@type': 'Organization', '@id': 'https://toolisme.com/#editorial-team', name: 'Toolisme Editorial Team' },
+      lastReviewedBy: { '@type': 'Person', '@id': 'https://toolisme.com/author/holive', name: 'Holive Hu' },
+      reviewedBy: { '@type': 'Person', '@id': 'https://toolisme.com/author/holive', name: 'Holive Hu' },
     },
     {
       '@type': 'WebSite',
@@ -102,12 +102,12 @@ const jsonLd = {
 }
 import Layout from '@/layouts/Layout.astro'
 ---
-<Layout title="How We Review — Toolisme" description="How we select, test, and score every tool we review — and how affiliate relationships do (and don't) affect our recommendations.">
+<Layout title="How We Research — Toolisme" description="How we select, research, and score every tool we cover — and how affiliate relationships do (and don't) affect our recommendations.">
 
 <PageHeader
   eyebrow="Editorial Standards"
-  title="How We Review"
-  description="How we select, test, and score every tool we review — and how affiliate relationships do (and don't) affect our recommendations."
+  title="How We Research"
+  description="How we select, research, and score every tool we cover — and how affiliate relationships do (and don't) affect our recommendations."
   breadcrumbs={[{ label: 'Methodology' }]}
 />
 
@@ -157,18 +157,19 @@ import Layout from '@/layouts/Layout.astro'
             We cover SaaS, AI, creator, security, and hardware tools for an English-speaking
             global audience — solo founders, small teams, and everyday makers who need to
             make a buying call without a procurement department. If a tool can save you
-            money, time, or a headache, we want to tell you whether it actually delivers.
+            money, time, or a headache, we want to help you figure out whether it actually
+            delivers.
           </p>
         </div>
 
         {/* Selection */}
         <div id="selection" class="scroll-mt-24">
-          <h2>How We Choose What to Review</h2>
+          <h2>How We Choose What to Cover</h2>
           <p>
-            We review tools our readers are already asking about or actively shopping for.
+            We cover tools our readers are already asking about or actively shopping for.
             Search demand, reader requests, and gaps in honest coverage drive our queue —
-            not sponsor interest. If a vendor offers to pay for a review, we politely
-            decline. Reviews are never for sale.
+            not sponsor interest. If a vendor offers to pay for a write-up, we politely
+            decline. Recommendations are never for sale.
           </p>
           <p>
             We draw clear category boundaries so comparisons stay fair. A password manager is
@@ -180,47 +181,42 @@ import Layout from '@/layouts/Layout.astro'
 
         {/* Testing */}
         <div id="testing" class="scroll-mt-24">
-          <h2>How We Test</h2>
+          <h2>How We Research</h2>
           <p>
-            We test what we genuinely can, and we say so plainly when we can't. Some tools on
-            Toolisme are reviewed hands-on by a real person, on real accounts we pay for
-            ourselves — no vendor-supplied demos, no press kits standing in for experience.
+            We're a research site, not a hands-on testing lab — and we say so plainly. Our
+            guides, comparisons, and checklists are built by gathering and cross-checking
+            three kinds of sources, so you get an organized, sourced picture instead of one
+            person's impression:
           </p>
+          <ul>
+            <li>
+              <strong>Official documentation</strong> — the vendor's own docs, feature
+              pages, and changelogs for what a tool actually does.
+            </li>
+            <li>
+              <strong>Published pricing</strong> — current plans and fees, so the numbers in
+              our comparisons reflect what you'd really pay today.
+            </li>
+            <li>
+              <strong>Sourced user feedback</strong> — real reports from public reviews,
+              app-store ratings, and communities, so strengths and weaknesses reflect many
+              users, not one anecdote.
+            </li>
+          </ul>
           <p>
-            But not every tool can be run that way: some are too costly, some are login-walled,
-            some require accounts or usage we don't have. In those cases we don't pretend to
-            have tested them. We base the review on official documentation, independent
-            testing, and sourced user feedback, and we label it clearly as research rather
-            than hands-on.
-          </p>
-          <p>
-            Every review states which of these it is — hands-on, research-based, or a mix of
-            both — up front and again in its methodology section, so you always know whether
-            the reviewer actually ran the tool.
-          </p>
-          <p>
-            Our test environment mirrors a working reader's setup: a current Windows and
-            macOS machine, a modern Chromium browser, and standard home or small-office
-            networking. For mobile tools we test on recent iOS and Android devices. Security
-            and privacy tools get extra scrutiny on a clean virtual machine so we can
-            observe network behavior without contaminating our main systems.
-          </p>
-          <p>
-            For tools we do test hands-on, we use each one inside a real workflow — often over
-            a week or more of daily use — rather than a quick demo click-through. When a test
-            is long, we say how long. During that window we collect the evidence we can: dated
-            screenshots of core workflows, exported outputs, and billing receipts. If we claim
-            a feature is broken, slow, or exceptional, there's a screenshot or log behind it —
-            and when there isn't, we say so instead of implying otherwise.
+            Every piece states which source backs each claim. When a claim comes from user
+            reports rather than the vendor, we say so — and where sources disagree, we show
+            both sides instead of smoothing it over.
           </p>
         </div>
 
         {/* Rubric */}
         <div id="rubric" class="scroll-mt-24">
-          <h2>Our Rating Rubric</h2>
+          <h2>Our Scoring Framework</h2>
           <p>
-            Each tool is scored across six dimensions, every one on a 0–10 scale. The
-            weights reflect what matters most to a real buying decision:
+            Each tool is scored across six dimensions, every one on a 0–10 scale, based on
+            the research above. The weights reflect what matters most to a real buying
+            decision:
           </p>
           <div class="not-prose mt-8">
             <RubricTable dimensions={RUBRIC_DIMENSIONS} client:load />
@@ -282,10 +278,10 @@ import Layout from '@/layouts/Layout.astro'
             and we'll verify and update.
           </p>
           <p>
-            We revisit every review on a rolling basis — at minimum every six months, or
+            We revisit every piece on a rolling basis — at minimum every six months, or
             sooner when a tool ships a major change. Every substantive edit is logged in a
-            public changelog on the review page so you can see what changed and when. No
-            silent rewrites.
+            public changelog on the page so you can see what changed and when. No silent
+            rewrites.
           </p>
         </div>
 
@@ -293,21 +289,19 @@ import Layout from '@/layouts/Layout.astro'
         <div id="authors" class="scroll-mt-24">
           <h2>Who Writes</h2>
           <p>
-            Toolisme reviews are written by editors who match their beat: software to Annie
-            Cole, creators and hardware to Trueer, and security to Bill Hartman, all under our
-            editor-in-chief's oversight. Where a reviewer can test a tool hands-on, they do;
-            where they can't, they aggregate and cite sourced user feedback and say which is
-            which. Each editor's background, expertise, and working method are described on
-            their author page.
+            Every piece on Toolisme is researched, written, and checked by one person —
+            Holive Hu, the site's founder and editor. Each guide, comparison, and checklist
+            is built from official documentation, published pricing, and sourced user
+            feedback, with every claim tied to the source behind it.
           </p>
           <p>
-            Every review carries the author's name and the date it was last verified. That
+            Every piece carries the author's name and the date it was last verified. That
             name is a real accountability marker, not a byline decoration: if the methodology
             slipped, the person responsible is right there.
           </p>
           <p>
-            You can meet the full team on our{' '}
-            <a href="/editorial-team" class="link-underline">editorial team page</a>.
+            You can read more about how he works on his{' '}
+            <a href="/author/holive" class="link-underline">author page</a>.
           </p>
         </div>
 
@@ -315,7 +309,7 @@ import Layout from '@/layouts/Layout.astro'
         <div id="contact" class="scroll-mt-24">
           <h2>Contact</h2>
           <p>
-            Questions, tips, or a tool you think we're missing? Reach the editorial team at:
+            Questions, tips, or a tool you think we're missing? Reach us at:
           </p>
           <div class="not-prose mt-6 space-y-3">
             {CONTACT_EMAILS.map((c) => (

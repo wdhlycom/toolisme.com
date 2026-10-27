@@ -25,7 +25,7 @@ whoShouldSkip: High-volume agencies burning 50,000+ credits a month (need Ultra 
 keyAdvantage: One subscription = prospecting + verification + warm-up + sequences + CRM, from $39/mo with warm-up included
 editorsPick: false
 featured: false
-author: "Annie Cole"
+author: "Holive Hu"
 ctaLabel: "Start free — no credit card"
 
 ---
@@ -195,7 +195,7 @@ For how to pick the other two links in the chain (pure warm-up vs pro sending), 
 
 **Research:** pricing and features are based on Snov.io's official pricing page (snov.io/pricing) and product docs, cross-checked against independent reviews (frontdeskreview — captured June 2026 — work-management.org, lagrowthmachine, saleshandy), verified in **August 2026**. Ratings are from G2 (4.6/5, 359 reviews) and Capterra (4.5/5, 215 reviews). Prices track the official page at verification time — they adjust, and the 25% annual discount is the current sticker. The disputed points (credit system, LinkedIn add-on pricing, data freshness) are flagged as such, straight from real user feedback.
 
-**Affiliate disclosure:** this review contains affiliate links. If you sign up through one, we may earn a small commission that helps cover testing costs. It doesn't change your price, and it doesn't change our verdict — every weakness above comes from real users, untouched. Affiliate links: see our [disclosure](/disclosure).
+**Affiliate disclosure:** this write-up contains affiliate links. If you sign up through one, we may earn a small commission that helps cover our testing costs. It doesn't change your price, and it doesn't change our verdict — every weakness above comes from real users, untouched. Affiliate links: see our [disclosure](/disclosure).
 
 *Pricing and features verified August 2026. Source: snov.io/pricing.*
 

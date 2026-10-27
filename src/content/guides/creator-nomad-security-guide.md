@@ -6,7 +6,7 @@ tags:
 summary: "The creator's nightmare isn't malware — it's a stolen account, a dead drive, or a cafe Wi-Fi sniffing your session. Layer your defenses: a password manager plus authenticator (and Passkey), a no-logs VPN with a kill switch, and a 3-2-1 backup you actually run."
 date: "2026-08-15"
 readTime: 10
-author: "Bill Hartman"
+author: "Holive Hu"
 ---
 
 Picture the failure modes creators actually hit: an account takeover that wipes years of work and a following built overnight, or a dead drive that loses months of edits mid-project. These aren't edge cases — account takeovers and drive failures are among the most commonly reported creator disasters, and they're exactly what the layers below are built to prevent.
