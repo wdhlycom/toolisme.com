@@ -24,8 +24,11 @@ whoShouldSkip: "Teams that want maximum volume at the lowest per-email cost, or 
 keyAdvantage: "Domain safety as the default — unlimited inboxes + free warm-up + deliverability monitor"
 editorsPick: false
 featured: false
-author: "Holive Hu"
+author: "Roamer Hu"
 ctaLabel: "Start Your 14-Day Free Trial (No Credit Card)"
+thirdPartyRating: 4.4
+thirdPartyRatingCount: 105
+thirdPartyRatingSource: "G2"
 ---
 
 # Woodpecker Review 2026: Cold Email That Lands Without Torching Your Domain

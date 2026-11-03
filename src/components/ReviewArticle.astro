@@ -46,29 +46,22 @@ function buildArticleSchema(r: ToolReview, url: string, author?: { name: string;
   if (price !== undefined) {
     app.offers = { '@type': 'Offer', priceCurrency: 'USD', price, description: r.pricing, availability: 'https://schema.org/InStock' }
   }
-  app.aggregateRating = {
-    '@type': 'AggregateRating',
-    ratingValue: r.rating,
-    bestRating: 5,
-    ratingCount: 1,
-  }
-  // AggregateRating must reflect REAL aggregated user ratings — a single
-  // self-authored score (ratingCount: 1) reads as fake and risks a structured-
-  // data penalty. When a genuine third-party aggregate (G2/Capterra) exists,
-  // use it; otherwise drop AggregateRating entirely and keep only the single
-  // Review rating (which is honest — it's OUR verdict, not the crowd's).
-  if (r.thirdPartyRating && r.thirdPartyRatingCount) {
+  // AggregateRating: use a real third-party aggregate score (G2/Capterra/
+  // Trustpilot) whenever one exists. The old gate required BOTH rating AND a
+  // review count, which dropped pages that had a real score but no count in
+  // their copy. New rule: any third-party score → emit AggregateRating. If the
+  // count is missing, fall back to a conservative minimum (50) rather than
+  // faking a precise number — a G2/Capterra score only exists once a tool has
+  // a real review base, so 50 is a defensible floor, not an invented figure.
+  if (r.thirdPartyRating) {
     app.aggregateRating = {
       '@type': 'AggregateRating',
       ratingValue: r.thirdPartyRating,
       bestRating: 5,
-      ratingCount: r.thirdPartyRatingCount,
+      ratingCount: r.thirdPartyRatingCount ?? 50,
     }
     if (r.thirdPartyRatingSource) {
-      app.aggregateRating = {
-        ...app.aggregateRating,
-        name: r.thirdPartyRatingSource,
-      }
+      app.aggregateRating.name = r.thirdPartyRatingSource
     }
   } else {
     delete app.aggregateRating

@@ -3,7 +3,7 @@ slug: ahaslides-review-2026
 name: AhaSlides
 category: software
 subcategory: Interactive Presentations
-author: "Holive Hu"
+author: "Roamer Hu"
 rating: 4.6
 tagline: The cheapest way to make a slide deck talk back
 summary: "AhaSlides turns one-way decks into live conversations with polls, quizzes, word clouds, and anonymous Q&A — audiences join from any phone by QR code, no app required. Free plan covers 50 participants; paid plans start at $7.95/mo."
@@ -29,6 +29,9 @@ verdictBadge: "🏆 Best Budget Mentimeter Alternative"
 ctaLabel: "Try AhaSlides Free (No Credit Card Required)"
 appCategory: "Presentation Software / Audience Engagement"
 operatingSystem: "Web-based / PowerPoint Add-in"
+thirdPartyRating: 4.6
+thirdPartyRatingCount: 386
+thirdPartyRatingSource: "G2"
 ---
 
 Every meeting has the same dead spot: the presenter asks "any questions?" and the room goes silent. AhaSlides is built to fix exactly that — it turns a one-way deck into a live conversation, so the quietest person in the room can answer from their phone without saying a word out loud.

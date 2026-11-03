@@ -24,8 +24,11 @@ whoShouldSkip: "Anyone warming a brand-new domain (<6 months) who will blindly a
 keyAdvantage: "Lowest real entry barrier + real inbox network + credit-card-free trial"
 editorsPick: false
 featured: false
-author: "Holive Hu"
+author: "Roamer Hu"
 ctaLabel: "Try WarmupInbox Free (7 Days, No Credit Card)"
+thirdPartyRating: 4.6
+thirdPartyRatingCount: 172
+thirdPartyRatingSource: "Trustpilot"
 ---
 
 # WarmupInbox Review: The $15/Month Warmup Engine That Gets Cold Emails Into the Inbox
