@@ -15,6 +15,23 @@ const { title = 'Toolisme — Smart minds leverage great tools', description = '
 const canonicalPath = Astro.url.pathname.replace(/(.+?)\/+$/, '$1') || '/'
 const canonical = new URL(canonicalPath, Astro.site ?? Astro.url).href
 
+// Organization entity — the E-E-A-T anchor that tells Google (and AI search
+// engines) who runs the site. sameAs ties the site entity to the founder's X
+// and Medium so the Person ↔ Organization relationship is externally verifiable.
+const SITE_BASE = 'https://toolisme.com'
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Toolisme',
+  url: SITE_BASE,
+  logo: `${SITE_BASE}/logo.png`,
+  description:
+    'An independent research studio that tests, reviews, and compares SaaS & AI tools so you can pick the right one without the trial-and-error.',
+  email: 'master@toolisme.com',
+  sameAs: ['https://x.com/RoamerHu', 'https://medium.com/@toolisme.com', 'https://github.com/toolisme', 'https://www.linkedin.com/company/toolisme'],
+  founder: { '@type': 'Person', name: 'Roamer Hu', sameAs: ['https://x.com/RoamerHu', 'https://medium.com/@toolisme.com'] },
+}
+
 const footerNav = [
   {
     title: 'Explore',
@@ -34,7 +51,7 @@ const footerNav = [
     title: 'Company',
     links: [
       { to: '/about', label: 'About Us' },
-      { to: '/author/holive', label: 'Author' },
+      { to: '/author/roamer', label: 'Author' },
       { to: '/methodology', label: 'Methodology' },
       { to: '/about#contact', label: 'Contact' },
     ],
@@ -58,6 +75,7 @@ const footerNav = [
     <title>{title}</title>
     <link rel="canonical" href={canonical} />
     <meta name="description" content={description} />
+    <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
@@ -109,7 +127,7 @@ const footerNav = [
               </p>
               <div class="mt-6 flex items-center gap-3">
                 <a
-                  href="https://x.com/toolisme"
+                  href="https://x.com/RoamerHu"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="X (Twitter)"

@@ -46,7 +46,33 @@ function buildArticleSchema(r: ToolReview, url: string, author?: { name: string;
   if (price !== undefined) {
     app.offers = { '@type': 'Offer', priceCurrency: 'USD', price, description: r.pricing, availability: 'https://schema.org/InStock' }
   }
-  app.aggregateRating = { '@type': 'AggregateRating', ratingValue: r.rating, bestRating: 5, ratingCount: 1 }
+  app.aggregateRating = {
+    '@type': 'AggregateRating',
+    ratingValue: r.rating,
+    bestRating: 5,
+    ratingCount: 1,
+  }
+  // AggregateRating must reflect REAL aggregated user ratings — a single
+  // self-authored score (ratingCount: 1) reads as fake and risks a structured-
+  // data penalty. When a genuine third-party aggregate (G2/Capterra) exists,
+  // use it; otherwise drop AggregateRating entirely and keep only the single
+  // Review rating (which is honest — it's OUR verdict, not the crowd's).
+  if (r.thirdPartyRating && r.thirdPartyRatingCount) {
+    app.aggregateRating = {
+      '@type': 'AggregateRating',
+      ratingValue: r.thirdPartyRating,
+      bestRating: 5,
+      ratingCount: r.thirdPartyRatingCount,
+    }
+    if (r.thirdPartyRatingSource) {
+      app.aggregateRating = {
+        ...app.aggregateRating,
+        name: r.thirdPartyRatingSource,
+      }
+    }
+  } else {
+    delete app.aggregateRating
+  }
   const reviewNode: Record<string, unknown> = {
     '@type': 'Review',
     name: `${r.name} Review 2026`,

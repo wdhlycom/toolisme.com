@@ -25,8 +25,11 @@ whoShouldSkip: High-volume agencies burning 50,000+ credits a month (need Ultra 
 keyAdvantage: One subscription = prospecting + verification + warm-up + sequences + CRM, from $39/mo with warm-up included
 editorsPick: false
 featured: false
-author: "Holive Hu"
+author: "Roamer Hu"
 ctaLabel: "Start free — no credit card"
+thirdPartyRating: 4.6
+thirdPartyRatingCount: 359
+thirdPartyRatingSource: "G2"
 
 ---
 # Snov.io Review: One Subscription That Replaces the Cold-Email Starter Stack

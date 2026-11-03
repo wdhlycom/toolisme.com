@@ -14,8 +14,8 @@ const { review, comparison } = Astro.props
 ---
 
 <Layout
-  title={`${review.name} | Toolisme`}
-  description={review.summary.slice(0, 160)}
+  title={`${review.name}: ${review.tagline} | Toolisme`}
+  description={review.summary.replace(/\s+/g, ' ').slice(0, 155)}
 >
   <ReviewArticle review={review} comparison={comparison} />
 </Layout>

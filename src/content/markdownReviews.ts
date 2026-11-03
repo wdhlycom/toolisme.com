@@ -30,6 +30,12 @@ interface MarkdownFrontmatter {
   operatingSystem?: string
   // Author display name (matches authorDetails.name in content.ts)
   author?: string
+  // Third-party rating for AggregateRating schema (G2/Capterra). Only fill
+  // when a real third-party aggregate score exists; leave empty otherwise so
+  // the page falls back to a single self-authored Review (no fake aggregates).
+  thirdPartyRating?: number
+  thirdPartyRatingCount?: number
+  thirdPartyRatingSource?: string
 }
 
 export interface MarkdownReview extends MarkdownFrontmatter {

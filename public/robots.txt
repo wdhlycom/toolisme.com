@@ -1,0 +1,17 @@
+# Toolisme — https://toolisme.com
+# Allow Googlebot (Search + AI Overviews) and the AI-search crawlers that
+# surface our content as citations. Training-only crawlers are not blocked here
+# (we want the citations and don't mind being referenced).
+
+User-agent: *
+Allow: /
+
+# AI search / citation crawlers
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://toolisme.com/sitemap.xml

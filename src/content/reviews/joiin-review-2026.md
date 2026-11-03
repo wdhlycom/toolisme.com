@@ -27,7 +27,10 @@ keyAdvantage: At the 10-company tier, Joiin runs $122/month against Fathom's Sil
 editorsPick: true
 featured: false
 ctaLabel: "Start 14-Day Free Trial"
-author: "Holive Hu"
+author: "Roamer Hu"
+thirdPartyRating: 4.7
+thirdPartyRatingCount: 78
+thirdPartyRatingSource: "G2"
 ---
 
 # How long should it take to consolidate five companies every month? Joiin's answer: from three weeks to a few hours.

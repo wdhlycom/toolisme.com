@@ -1,0 +1,35 @@
+# Toolisme
+
+> Toolisme is an independent research studio that tests, reviews, and compares SaaS & AI tools — so you can pick the right one without the trial-and-error. Every review traces its claims to real hands-on testing or sourced user reports (G2, Capterra, Reddit, official docs), with transparent pricing verification dates and affiliate disclosure on every page.
+
+## Core pages
+
+- [Home](https://toolisme.com/): Overview, editor's picks, and category navigation.
+- [About](https://toolisme.com/about): Who we are, how we research, and our independence promise.
+- [Methodology](https://toolisme.com/methodology): The scoring framework behind every review and comparison.
+- [Author](https://toolisme.com/author/roamer): Roamer Hu, founder and editor-in-chief.
+- [Disclosure](https://toolisme.com/disclosure): Affiliate and editorial-independence disclosure.
+
+## Reviews
+
+- [AhaSlides Review 2026](https://toolisme.com/reviews/software/ahaslides-review-2026): Interactive presentations and live polling vs Mentimeter and Slido.
+- [Buffer Review 2026](https://toolisme.com/reviews/creators/buffer-review-2026): Multi-platform social scheduling for creators.
+- [Geo Targetly Review 2026](https://toolisme.com/reviews/software/geotargetly-review-2026): Geo-targeting and localization for storefronts.
+- [Joiin Review 2026](https://toolisme.com/reviews/software/joiin-review-2026): Multi-entity financial consolidation and reporting.
+- [Keychron Q1 Max Review 2026](https://toolisme.com/reviews/hardware/keychron-q1-max-review-2026): A custom mechanical keyboard, spec by spec.
+- [Snov.io Review 2026](https://toolisme.com/reviews/software/snovio-review-2026): B2B lead generation and cold outreach.
+- [WarmupInbox Review 2026](https://toolisme.com/reviews/software/warmupinbox-review-2026): Email warm-up and deliverability.
+- [WiziShop Review 2026](https://toolisme.com/reviews/creators/wizishop-review-2026): AI-first ecommerce builder.
+- [Woodpecker Review 2026](https://toolisme.com/reviews/software/woodpecker-review-2026): Cold email with domain-safety focus.
+
+## Comparisons
+
+- [AI Headshot Tools Comparison 2026](https://toolisme.com/comparisons/software/ai-headshot-tools-comparison-2026): HeadshotPro vs Aragon.ai vs BetterPic vs Proshoot.
+- [TubeMagic vs Subscribr 2026](https://toolisme.com/comparisons/software/tubemagic-vs-subscribr-2026): Two AI YouTube scripting tools, head to head.
+
+## Guides
+
+- [How to Choose SaaS & AI Tools](https://toolisme.com/guides/how-to-choose-saas-ai-tools)
+- [How to Choose a Mechanical Keyboard](https://toolisme.com/guides/how-to-choose-a-mechanical-keyboard)
+- [Remote Workstation Hardware Guide](https://toolisme.com/guides/remote-workstation-hardware-guide)
+- [Creator Nomad Security Guide](https://toolisme.com/guides/creator-nomad-security-guide)

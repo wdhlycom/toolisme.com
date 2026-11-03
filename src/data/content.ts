@@ -39,6 +39,9 @@ export interface ToolReview {
   operatingSystem?: string
   author?: string
   markdownBody?: string
+  thirdPartyRating?: number
+  thirdPartyRatingCount?: number
+  thirdPartyRatingSource?: string
 }
 
 const baseCategories: Category[] = [
@@ -112,6 +115,9 @@ const _allArticles: ToolReview[] = [
     appCategory: r.appCategory,
     operatingSystem: r.operatingSystem,
     author: r.author,
+    thirdPartyRating: r.thirdPartyRating,
+    thirdPartyRatingCount: r.thirdPartyRatingCount,
+    thirdPartyRatingSource: r.thirdPartyRatingSource,
   })),
 ]
 
@@ -172,19 +178,22 @@ export interface AuthorDetail {
 
 export const authorDetails: AuthorDetail[] = [
   {
-    slug: 'holive',
-    name: 'Holive Hu',
+    slug: 'roamer',
+    name: 'Roamer Hu',
     role: 'Founder & Editor-in-Chief',
     location: 'Remote',
     avatar: '/avatars/holive.jpg',
     about:
-      "Holive Hu is the founder and editor of Toolisme. He built the site to spare other teams the trial-and-error of choosing software. Every guide, comparison, and checklist on Toolisme is researched, written, and checked by him.",
+      "Roamer Hu is the founder and editor of Toolisme. He built the site to spare other teams the trial-and-error of choosing software. Every guide, comparison, and checklist on Toolisme is researched, written, and checked by him.",
     expertise: ['SaaS selection', 'productivity tools', 'research methodology', 'affiliate transparency'],
     howIWork:
       "I research every tool through official documentation, published pricing, and sourced user reports from public reviews and communities — and I say which source backs each claim. Every piece on Toolisme goes through me before it goes live.",
-    sameAs: ['https://x.com/HoliveHu'],
-    socials: [{ label: 'X', url: 'https://x.com/HoliveHu' }],
-    disclosure: 'Content on Toolisme is written and checked by Holive Hu. See our Affiliate Disclosure.',
+    sameAs: ['https://x.com/RoamerHu', 'https://medium.com/@toolisme.com'],
+    socials: [
+      { label: 'X', url: 'https://x.com/RoamerHu' },
+      { label: 'Medium', url: 'https://medium.com/@toolisme.com' },
+    ],
+    disclosure: 'Content on Toolisme is written and checked by Roamer Hu. See our Affiliate Disclosure.',
   },
 ]
 
@@ -193,16 +202,17 @@ export const getAuthor = (id: string): AuthorDetail | undefined =>
 
 export const teamMembers: TeamMember[] = [
   {
-    name: 'Holive Hu',
-    slug: 'holive',
+    name: 'Roamer Hu',
+    slug: 'roamer',
     role: 'Founder & Editor-in-Chief',
-    bio: "Holive Hu is the founder and editor of Toolisme. He built the site to spare other teams the trial-and-error of choosing software. Every guide, comparison, and checklist on Toolisme is researched, written, and checked by him.",
+    bio: "Roamer Hu is the founder and editor of Toolisme. He built the site to spare other teams the trial-and-error of choosing software. Every guide, comparison, and checklist on Toolisme is researched, written, and checked by him.",
     location: 'Remote',
-    initials: 'HH',
+    initials: 'RH',
     accentClass: 'bg-accent-100 text-accent-800',
     avatar: '/avatars/holive.jpg',
     socials: [
-      { label: 'X', url: 'https://x.com/HoliveHu' },
+      { label: 'X', url: 'https://x.com/RoamerHu' },
+      { label: 'Medium', url: 'https://medium.com/@toolisme.com' },
     ],
     authorPage: true,
   },
