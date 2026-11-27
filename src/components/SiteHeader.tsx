@@ -28,6 +28,8 @@ const navLinks: NavLinkItem[] = [
       { to: '/reviews/hardware', label: 'Hardware' },
     ],
   },
+  { to: '/vpn', label: 'VPN' },
+  { to: '/aiauto', label: 'AI Automation' },
   { to: '/methodology', label: 'Methodology' },
   { to: '/about', label: 'About' },
 ]

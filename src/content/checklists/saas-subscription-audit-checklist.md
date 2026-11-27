@@ -6,7 +6,7 @@ tags:
 summary: "A copy-paste checklist to find and cancel the tools you pay for but never open. Run it quarterly and most teams report 30–40% savings."
 date: "2026-10-27"
 readTime: 6
-author: "Holive Hu"
+author: "Roamer Hu"
 ---
 
 Most teams pay for far more tools than they actually use. The fix isn't another tool — it's a boring, repeatable audit. Here's the checklist, ready to run.

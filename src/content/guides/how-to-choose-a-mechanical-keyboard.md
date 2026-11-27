@@ -6,7 +6,7 @@ tags:
 summary: A workflow-first method for picking a mechanical keyboard — match layout and switch to how you actually type, read the complaints that predict failure, and skip the spec-sheet noise.
 date: "2026-02-12"
 readTime: 7
-author: "Holive Hu"
+author: "Roamer Hu"
 ---
 
 Mechanical keyboard shopping in 2026 is less a question of "which board is best" and more a question of "which board silently fails my actual workflow." The spec sheets all look similar. The reviews all sound happy. Then the board arrives and the thing you do every day — code, write, game — bumps into a layout quirk or a rattle nobody mentioned.
@@ -113,4 +113,4 @@ Keyboards fail in the first year more often than most peripherals — a dead swi
 - **Method:** This is an editorial methodology guide. We surveyed community discussions (r/MechanicalKeyboards, r/Keychron) via secondary compilations — switchyard.club, guidespot, learntocodewith.me, keebkit, tech-insider — and cross-checked hardware explainers (kbdcompare, keebarchive, redragon). Direct Reddit threads were not independently crawled; every community quote above is attributed to the compiling source, not presented as first-hand testing.
 - **No product is recommended and no affiliate links are included.** Selection criteria are editorial.
 - **Collection date:** 2026-08-20.
-- **Author:** Holive (Editor / Guides).
+- **Author:** Roamer Hu (Editor / Guides).

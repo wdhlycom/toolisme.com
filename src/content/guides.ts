@@ -9,7 +9,7 @@ export interface GuideFrontmatter {
   summary: string
   date: string
   readTime: number
-  /** Author display name. Defaults to the editor-in-chief (Holive) when omitted. */
+  /** Author display name. Defaults to the editor-in-chief (Roamer Hu) when omitted. */
   author?: string
 }
 
@@ -33,7 +33,7 @@ function parseFrontmatter(raw: string): Guide {
     summary: frontmatter.summary ?? '',
     date: frontmatter.date ?? '',
     readTime: frontmatter.readTime ?? 5,
-    author: frontmatter.author ?? 'Holive',
+    author: frontmatter.author ?? 'Roamer Hu',
     markdownBody: match[2],
   }
 }

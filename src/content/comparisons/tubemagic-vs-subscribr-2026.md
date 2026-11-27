@@ -22,7 +22,7 @@ keyAdvantage: TubeMagic wins on speed + SEO, Subscribr wins on depth + retention
 editorsPick: false
 featured: false
 comparisonOnly: true
-author: "Holive Hu"
+author: "Roamer Hu"
 ---
 
 # TubeMagic vs Subscribr: Which AI Script Tool for Your YouTube Automation?

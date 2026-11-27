@@ -5,9 +5,11 @@ import SiteHeader from '@/components/SiteHeader'
 interface Props {
   title?: string
   description?: string
+  /** HTML lang for the page. Defaults to 'en'; Chinese sections pass 'zh-CN'. */
+  lang?: string
 }
 
-const { title = 'Toolisme — Smart minds leverage great tools', description = 'We research, compare, and organize the best SaaS & AI tools — so you can pick the right one without the trial-and-error.' } = Astro.props
+const { title = 'Toolisme — Smart minds leverage great tools', description = 'We research, compare, and organize the best SaaS & AI tools — so you can pick the right one without the trial-and-error.', lang = 'en' } = Astro.props
 
 // Self-referencing canonical. Normalised to NO trailing slash so it matches the
 // site's internal links and public/sitemap.xml (Vercel serves both /about and
@@ -44,6 +46,10 @@ const footerNav = [
       { to: '/reviews/creators', label: 'Creators' },
       { to: '/reviews/security', label: 'Security' },
       { to: '/reviews/hardware', label: 'Hardware' },
+      { to: '/vpn', label: 'VPN' },
+      { to: '/zh/vpn', label: 'VPN（中文）' },
+      { to: '/aiauto', label: 'AI Automation' },
+      { to: '/zh/aiauto', label: 'AI 自动化' },
       { to: '/guestbook', label: 'Guestbook' },
     ],
   },
@@ -67,7 +73,7 @@ const footerNav = [
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -75,6 +81,7 @@ const footerNav = [
     <title>{title}</title>
     <link rel="canonical" href={canonical} />
     <meta name="description" content={description} />
+    <meta name="impact-site-verification" value="501febc7-0916-4c1a-922c-fdcfd25502c8" />
     <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

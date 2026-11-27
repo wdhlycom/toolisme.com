@@ -1,0 +1,47 @@
+---
+import { Clock, ArrowRight, ShieldCheck, Languages } from 'lucide-react'
+import { vpnArticles } from '@/content/vpn'
+import Layout from '@/layouts/Layout.astro'
+
+const sorted = [...vpnArticles].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+---
+<Layout title="VPN 实测指南与测评 — Toolisme" description="真实环境下的 VPN 实测——哪些在审查网络下还能连上、哪些已经失效，以及决定成败的落地前设置。" lang="zh-CN">
+
+<section class="bg-white dark:bg-ink-950">
+  <div class="container-page py-14">
+    <p class="eyebrow">VPN</p>
+    <h1 class="mt-2 font-serif text-4xl font-medium tracking-tight text-ink-900 sm:text-5xl">VPN 实测指南与测评</h1>
+    <p class="mt-3 max-w-2xl text-lg leading-relaxed text-ink-600 text-pretty dark:text-ink-300">
+      能在审查网络下存活的 VPN，不会出现在通用排行榜上。这里的每一篇都来自实地实测——什么能连、什么死了，以及决定结果的设置步骤。
+    </p>
+    <a href="/vpn" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400 dark:hover:text-accent-300"><Languages class="h-4 w-4" />English</a>
+  </div>
+</section>
+
+<section class="container-page pb-20">
+  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    {sorted.map((article) => (
+      <a href={`/zh/vpn/${article.slug}`} class="card-hover group flex flex-col p-6">
+        <div class="flex flex-wrap gap-1.5">
+          {article.tags.map((tag) => (
+            <span class="rounded-full bg-ink-100 px-2.5 py-0.5 text-xs font-semibold text-ink-600 dark:bg-ink-800 dark:text-ink-300">{tag}</span>
+          ))}
+        </div>
+        <h2 class="mt-3 font-serif text-lg font-medium tracking-tight text-ink-900 group-hover:text-accent-700 dark:text-ink-100 dark:group-hover:text-accent-400">{article.title}</h2>
+        <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-600 line-clamp-3 dark:text-ink-300">{article.summary}</p>
+        <div class="mt-5 flex items-center justify-between border-t border-ink-100 pt-4 dark:border-ink-800">
+          <span class="flex items-center gap-1 text-xs font-medium text-ink-400 dark:text-ink-500"><Clock class="h-3.5 w-3.5" />{article.readTime} 分钟阅读</span>
+          <span class="inline-flex items-center gap-1 text-sm font-semibold text-accent-700 group-hover:text-accent-900 dark:text-accent-400 dark:group-hover:text-accent-300">阅读全文<ArrowRight class="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+        </div>
+      </a>
+    ))}
+  </div>
+  {sorted.length === 0 && (
+    <div class="flex flex-col items-center gap-3 py-16 text-center">
+      <ShieldCheck class="h-10 w-10 text-ink-300" />
+      <p class="text-ink-500 dark:text-ink-400">第一篇 VPN 指南正在实测中，敬请期待。</p>
+    </div>
+  )}
+</section>
+
+</Layout>

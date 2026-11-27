@@ -1,0 +1,47 @@
+---
+import { Clock, ArrowRight, Workflow, Languages } from 'lucide-react'
+import { aiautoArticles } from '@/content/aiauto'
+import Layout from '@/layouts/Layout.astro'
+
+const sorted = [...aiautoArticles].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+---
+<Layout title="AI 自动化 — Toolisme" description="面向独立开发者和小团队的实际 AI 自动化——工作流结构、上手配方，以及我们自己开发并使用的工具。" lang="zh-CN">
+
+<section class="bg-white dark:bg-ink-950">
+  <div class="container-page py-14">
+    <p class="eyebrow">AI 自动化</p>
+    <h1 class="mt-2 font-serif text-4xl font-medium tracking-tight text-ink-900 sm:text-5xl">写给独立开发者的 AI 自动化</h1>
+    <p class="mt-3 max-w-2xl text-lg leading-relaxed text-ink-600 text-pretty dark:text-ink-300">
+      不需要开发团队，不需要企业预算——只有实用的 AI 工作流结构、上手配方，以及我们自己搭建并用来运营这个站点的工具的真实记录。
+    </p>
+    <a href="/aiauto" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400 dark:hover:text-accent-300"><Languages class="h-4 w-4" />English</a>
+  </div>
+</section>
+
+<section class="container-page pb-20">
+  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    {sorted.map((article) => (
+      <a href={`/zh/aiauto/${article.slug}`} class="card-hover group flex flex-col p-6">
+        <div class="flex flex-wrap gap-1.5">
+          {article.tags.map((tag) => (
+            <span class="rounded-full bg-ink-100 px-2.5 py-0.5 text-xs font-semibold text-ink-600 dark:bg-ink-800 dark:text-ink-300">{tag}</span>
+          ))}
+        </div>
+        <h2 class="mt-3 font-serif text-lg font-medium tracking-tight text-ink-900 group-hover:text-accent-700 dark:text-ink-100 dark:group-hover:text-accent-400">{article.title}</h2>
+        <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-600 line-clamp-3 dark:text-ink-300">{article.summary}</p>
+        <div class="mt-5 flex items-center justify-between border-t border-ink-100 pt-4 dark:border-ink-800">
+          <span class="flex items-center gap-1 text-xs font-medium text-ink-400 dark:text-ink-500"><Clock class="h-3.5 w-3.5" />{article.readTime} 分钟阅读</span>
+          <span class="inline-flex items-center gap-1 text-sm font-semibold text-accent-700 group-hover:text-accent-900 dark:text-accent-400 dark:group-hover:text-accent-300">阅读全文<ArrowRight class="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+        </div>
+      </a>
+    ))}
+  </div>
+  {sorted.length === 0 && (
+    <div class="flex flex-col items-center gap-3 py-16 text-center">
+      <Workflow class="h-10 w-10 text-ink-300" />
+      <p class="text-ink-500 dark:text-ink-400">第一篇自动化指南正在工作台上，敬请期待。</p>
+    </div>
+  )}
+</section>
+
+</Layout>
