@@ -29,6 +29,13 @@ ctaLabel: "Start Your 14-Day Free Trial (No Credit Card)"
 thirdPartyRating: 4.4
 thirdPartyRatingCount: 105
 thirdPartyRatingSource: "G2"
+targetQueries:
+  - q: "What is the safest cold email tool for protecting my domain?"
+    a: "Woodpecker treats domain safety as its default: a Deliverability Monitor, adaptive sending throttling, free email verification to block hard bounces, and unlimited inboxes at no extra cost. It suits small teams that care more about staying out of spam folders than raw sending volume."
+  - q: "How much does Woodpecker cost compared to Instantly or Smartlead?"
+    a: "Woodpecker starts at $35/month for 500 contacts, or about $23/month billed annually, with unlimited inboxes included. Its cost climbs when you add LinkedIn, API or extra warm-up. Competitors may win on per-email volume, but charge separately for mailboxes."
+  - q: "Can I use Woodpecker for cold email without a separate verification tool?"
+    a: "Yes. Its free Bounce Shield verification blocks hard bounces before sending, and the free warm-up plus deliverability monitor cover the basics. You still need a separate lead source such as Snov.io — Woodpecker sends sequences, it does not find leads."
 ---
 
 # Woodpecker Review 2026: Cold Email That Lands Without Torching Your Domain

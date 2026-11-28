@@ -36,6 +36,10 @@ interface MarkdownFrontmatter {
   thirdPartyRating?: number
   thirdPartyRatingCount?: number
   thirdPartyRatingSource?: string
+  // Question-style search queries this article answers. Rendered as a
+  // "Common questions" H2 block so search engines and AI crawlers can match
+  // the page to real user questions (not just the brand name).
+  targetQueries?: { q: string; a: string }[]
 }
 
 export interface MarkdownReview extends MarkdownFrontmatter {

@@ -29,6 +29,13 @@ ctaLabel: "Try WarmupInbox Free (7 Days, No Credit Card)"
 thirdPartyRating: 4.6
 thirdPartyRatingCount: 172
 thirdPartyRatingSource: "Trustpilot"
+targetQueries:
+  - q: "How do I warm up a new email domain without getting suspended?"
+    a: "Start with a conservative warm-up pace, especially on domains under six months old. WarmupInbox uses a 30,000+ real-inbox network and works well for established mailboxes at $15/inbox/month, but its default settings are aggressive on new domains — reduce the ramp and monitor Google Workspace or Outlook suspension warnings closely."
+  - q: "What is the best email warmup tool for a small team on a budget?"
+    a: "WarmupInbox is the cheapest real entry point at $15 per inbox per month annually, with a 7-day no-card trial and about 10 minutes of setup. It lacks a sender-reputation health score and continuous DNS monitoring, so teams needing deep diagnostics should look at MailReach instead."
+  - q: "Does email warmup actually improve deliverability?"
+    a: "Yes, when the mailbox is established and the warm-up pace is realistic. WarmupInbox generates real interactions across its inbox network to build sender reputation. The failure case is a brand-new domain pushed at aggressive defaults — multiple Trustpilot and G2 users report suspensions from that combination."
 ---
 
 # WarmupInbox Review: The $15/Month Warmup Engine That Gets Cold Emails Into the Inbox

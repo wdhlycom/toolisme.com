@@ -26,6 +26,13 @@ ctaLabel: "Try WiziShop Free for 7 Days (No Card)"
 editorsPick: false
 featured: false
 author: "Roamer Hu"
+targetQueries:
+  - q: "Can an ecommerce builder write product descriptions with AI automatically?"
+    a: "WiziShop generates SEO-optimized product copy, translations and images in-house with no plugin stack. Its Pizi mobile app turns a photo into a product page in one click. We ran it for several days on a mock store; the English descriptions were usable with light editing. Plans start at €24.90/month annually."
+  - q: "Is WiziShop a good Shopify alternative for small sellers?"
+    a: "For US/EU sellers with many SKUs, yes — the built-in AI suite covers copy, SEO, translation and product images that Shopify handles via paid apps. It costs more than Shopify's base tier and language support stops at Dutch and Portuguese, so Asian-market sellers should look elsewhere."
+  - q: "How much does WiziShop cost and does it have a free trial?"
+    a: "WiziShop starts at €24.90/month billed annually and offers a 7-day free trial with no credit card. Higher tiers run to €1,300/month for larger operations. The entry price sits above Shopify's base tier, which tight budgets will feel."
 ---
 
 # WiziShop Review 2026: We Let AI Write 300 Product Descriptions So We Could Spend the Time Picking Winners

@@ -42,6 +42,7 @@ export interface ToolReview {
   thirdPartyRating?: number
   thirdPartyRatingCount?: number
   thirdPartyRatingSource?: string
+  targetQueries?: { q: string; a: string }[]
 }
 
 const baseCategories: Category[] = [
@@ -118,6 +119,7 @@ const _allArticles: ToolReview[] = [
     thirdPartyRating: r.thirdPartyRating,
     thirdPartyRatingCount: r.thirdPartyRatingCount,
     thirdPartyRatingSource: r.thirdPartyRatingSource,
+    targetQueries: r.targetQueries,
   })),
 ]
 

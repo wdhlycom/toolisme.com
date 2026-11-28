@@ -30,6 +30,13 @@ author: "Roamer Hu"
 thirdPartyRating: 4.3
 thirdPartyRatingCount: 1000
 thirdPartyRatingSource: "G2"
+targetQueries:
+  - q: "What is the easiest social media scheduler for a small business?"
+    a: "Buffer is the simplest multi-platform scheduler: connect Instagram, X, LinkedIn, TikTok and 11+ others, queue a week of posts, and let the AI assistant rewrite each one for each platform's tone. The free plan covers 3 channels with 10 scheduled posts each; paid plans bill per channel from $6."
+  - q: "Is Buffer worth paying for in 2026?"
+    a: "For solo creators and small brands, yes — it compresses multi-platform publishing into three steps and 1,000+ G2 reviewers call it near-zero learning curve. It stops being value for money above 8 channels, where per-channel billing passes $40/month and analytics stay shallow."
+  - q: "Which social media scheduler supports the most platforms?"
+    a: "Buffer covers 11+ platforms including Threads, Bluesky and Mastodon, more than most rivals in its class. Hootsuite and Sprout cover similar ground but target teams that need social listening and competitor tracking — features Buffer does not offer."
 ---
 
 # Buffer Review: From "Posting Every Day" to "Queueing Once a Week"

@@ -30,6 +30,13 @@ cons:
   - City-level accuracy only 70–80%, and VPN or mobile users may misresolve
   - Busy dashboard in week one while learning the rule logic
   - Overkill for purely local or single-market sites
+targetQueries:
+  - q: "How do I show different prices and languages to visitors in different countries?"
+    a: "Geo Targetly adds one line of JavaScript to your site, then automatically shows each visitor their own language, currency and country-specific offers. Plans start at $9/month billed annually with a 14-day no-card trial, and every tier includes redirects, personalization, popups and compliance blocks."
+  - q: "What is the easiest geo-targeting tool for a Shopify store?"
+    a: "Geo Targetly works on Shopify, WordPress, Webflow and custom sites through a single lightweight script under 50KB that loads asynchronously. It includes unlimited domains and a test mode to simulate locations before publishing. City-level accuracy is only 70–80%, so VPN users can misresolve."
+  - q: "Is Geo Targetly worth it for a small cross-border store?"
+    a: "If you sell into several countries, yes — $9/month annually buys the full geo-targeting toolkit and replaces a pile of plugins. For a single-market site or very low traffic, the pageview metering and rule-learning curve make it overkill."
 ---
 
 > **The one-liner**: if your website sells to more than one country, Geo Targetly is probably the best value in geo-targeting right now. One line of JavaScript, and visitors automatically see **their own language, their own currency, the promotions meant for their country** — and you can quietly block the traffic that was never going to convert anyway. From **$9/month billed annually**, with a **14-day free trial and no credit card required**. Let's break it down.
