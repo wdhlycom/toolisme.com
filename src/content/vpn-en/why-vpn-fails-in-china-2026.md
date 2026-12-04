@@ -84,8 +84,6 @@ The confusing case is a node list that goes "all red" and then "all green" again
 
 **On "are the nodes fake":** the latencies in this screenshot clustering tightly at 24–27ms are a hint. Truly independent datacenters spread out more. When several nodes show identical latency and fail and recover in lockstep, the reasonable reading is a shared entry point, or multiple list entries pointing at the same machine on different ports. That doesn't make the service useless — it means "number of nodes" is not "number of independent routes". Don't let the count fool you when judging reliability.
 
-> Add real material: you mentioned "sometimes every node fails and recovers at the same time". One real episode is enough — were you on Wi-Fi or mobile data, did switching networks fix it instantly, and how long until everything came back? Three sentences turn this table into your own experience.
-
 ## A pre-flight checklist
 
 - [ ] Install the app and confirm one successful connection now
@@ -98,8 +96,6 @@ The confusing case is a node list that goes "all red" and then "all green" again
 ## The honest truth
 
 No VPN can guarantee a 100% connection — censorship and counter-censorship are an ongoing arms race. All you can do is pick a provider with obfuscation and active IP rotation, and **finish every bit of preparation while you still have an unrestricted network**.
-
-> Add real material: What actually failed on your last trip — no connection, connected but slow, or couldn't reach the provider's site? One real story turns this explainer into first-hand experience.
 
 ---
 
