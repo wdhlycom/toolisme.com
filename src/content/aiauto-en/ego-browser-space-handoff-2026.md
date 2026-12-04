@@ -1,79 +1,61 @@
 ---
 slug: ego-browser-space-handoff-2026
-title: "Let an AI Agent Use Your Logged-In Browser: EGO Spaces and Human Handoff (2 Screenshots)"
+title: "Let an AI Agent Use Your Logged-In Browser: EGO Profiles and Spaces Explained"
 tags:
   - ai-tools
   - automation
   - browser-agents
   - ego
-summary: "Browser agents fail at login walls because they start in a fresh browser. EGO takes the opposite route: you log in first, the agent picks up where you left off, and each task runs in its own Space. Two real interface screenshots show how it works."
-date: "2026-12-04"
-readTime: 11
+summary: "Browser agents stall at login walls because they start in a fresh browser. ego(lite) lets the agent use accounts you're already logged into. Only two concepts matter — Profile and Space — explained here with two real screenshots from my own setup."
+date: "2026-12-05"
+readTime: 9
 author: "Roamer Hu"
 lang: en
 ---
 
-## Stop making the agent log in again
+After running ego(lite) for a while, I found there are really only two things worth understanding: Profile and Space. Once those click, you just tell the agent what to do — no need to study rendering engines or DOM internals. So I'll skip the theory and use two screenshots from my own browser to explain them.
 
-The last article broke down six roadblocks for browser agents. They all come back to one root cause: **the agent starts from scratch in a fresh browser**, with none of your login state, proving its identity at every step.
+> Note: ego(lite) is a Chromium browser for Windows (macOS came first; Windows followed later). Screenshots are from my own setup. Check the official docs for current features.
 
-Change the starting point and most of it disappears. Log in to your accounts the way you normally would, then let the agent use that same browser. Login stops being a problem, because the places you're logged in are exactly where it needs to go.
+![EGO's Space panel: six tasks running in parallel, one marked "needs your attention"](/aiauto/ego-space-overview.png)
 
-For this to work, two things have to hold: **tasks must not interfere with each other**, and **the agent must hand control back when only a human can proceed**. EGO browser builds both into its interface.
+## Profile: think of it as one browser account
 
-> Note: the screenshots below come from my own EGO setup and are used to explain the feature structure. Check the vendor's current docs for up-to-date capabilities and platform support.
+A Profile is simply a separate browser account — it keeps its own sign-in state, cookies and bookmarks. It's what you switch between when you change users in Chrome.
 
-## Spaces: one separate room per task
+One Profile can be signed in to many websites at once: work email, a client dashboard, your project tracker all live in the same Profile. You don't need a new Profile for every site. A second Profile is only needed when you want **two identities on the same site** — say a company account and a personal one.
 
-![EGO's Space panel: six task cards running in parallel, one marked "needs your attention"; a hint at the bottom shows Alt+S to switch spaces](/aiauto/ego-space-overview.png)
+To create or rename one, type `chrome://profile-picker` in the address bar and click Add. You can also import your existing Chrome profile in one step; sites you were logged into stay logged in.
 
-There are six task cards here, almost all marked "running": one on trueer.com running a Space, one on advanhu running Profile 5, and others labelled auto-aryabuddhist, auto-HoliveHu, auto-finan….
+## Space: a work room opened inside a Profile
 
-The detail that matters is the yellow label — **"needs your attention"**. Tasks don't grind on until they crash; they stop at the point where a human is required and wait.
+A Space is a task workspace. Each task gets its own Space, and the agent works on tabs inside it — it won't touch your own tabs or steal your mouse.
 
-These cards are separate **Spaces**. Each task opens its own tabs and operates inside its own space. Your main browsing session is untouched, and several tasks run at once without stealing each other's mouse or closing each other's tabs. That's the fix for the "parallel tasks fight each other" roadblock.
+Here's the relationship that matters: **one Profile can open several Spaces, and those Spaces share that Profile's underlying login state**. Log in once in a Profile, and every Space opened from it carries the same cookies — the agent doesn't log in again and again.
 
-The hint at the bottom (hold Alt and tap S to switch spaces) tells you something else: you can jump into any space and watch what the agent is doing. It's not a black box.
+The reverse works too: one agent can open Spaces from different Profiles in parallel — a work account and a personal account, for example — and group results by account.
 
-## Human handoff: giving control back when it's stuck
+![EGO's control bar: "you are in control", with "Hand to Agent" and "Stop task"](/aiauto/ego-reddit-handoff.png)
 
-![EGO's floating control bar: "auto-aryabuddhist — you are in control", with "Hand to Agent" and "Stop task" buttons](/aiauto/ego-reddit-handoff.png)
+## When it needs you, it hands control back
 
-This is a live view on r/Buddhism. Look at the control bar at the bottom: **"you are in control"**, with two buttons beside it — "Hand to Agent" and "Stop task".
+The bar at the bottom of the screenshot is where the handoff happens. When the agent hits a step only you can do — sign-in, a QR scan, a verification code — the status changes to "needs your attention" and control comes back to you. Finish it, click "Hand to Agent", and it continues from where you stopped. If something looks wrong, "Stop task" ends it immediately.
 
-That's the full handoff loop:
+The official docs call this Take over / Return to agent. Same idea.
 
-1. **The agent reaches something only you can do** (a CAPTCHA, a 2FA code, a judgment call) → the status changes to "needs your attention" and control comes back to you.
-2. **You handle it** — slide the puzzle, enter the code, make the call.
-3. **Click "Hand to Agent"** and the agent continues from exactly where you stopped.
-4. **Anytime it looks wrong**, "Stop task" kills it immediately.
+## How to use it: just tell the agent what you want
 
-The CAPTCHA roadblock and the opaque-failure roadblock from the previous article both have concrete answers here: the agent doesn't guess at CAPTCHAs, it hands them to you; the status is written on the screen, so you're not reading logs and guessing.
+No SDK, no remote debugging. Once installed, open the agent you already use (Claude Code, Codex, etc.), type `/ego-browser`, then say what you want in plain language — for example: "Use the Brand and Personal Profiles, one Space each. Open X Home, pick posts worth following up on, draft replies per account, group results by account. Do not publish."
 
-## How the agent "sees" a page
+The agent opens the Spaces, identifies the accounts and does the work. Your job is only two things: give Profiles recognisable names, and say clearly which account each task uses.
 
-Reading raw HTML is inefficient. A better approach turns the page into a semantic tree: every clickable and fillable element gets a number, and the agent acts by number instead of writing selectors or calculating screen coordinates.
+## When it's worth it
 
-That directly sidesteps two of the earlier roadblocks — **drifting element locations** (no class names or coordinates involved) and **dynamic pages** (the semantic snapshot reflects the rendered page, not an empty HTML shell).
-
-## How to read the vendor's numbers
-
-EGO has published a benchmark: 93.5% completion on 31 real-world tasks behind logins, against 77.4% for a comparison approach, with lower cost and time per task.
-
-That's vendor-published data — useful for direction, not an independent verdict. The two interface screenshots above matter more: the mechanisms they show (Space isolation, human handoff) tell you more about whether this route works than any score.
-
-## When it's worth using
-
-- **Task sits behind a login** → worth it. This is what the design does best.
-- **Site has CAPTCHAs or bot checks** → worth it. Handoff beats a hard failure.
-- **Several jobs in parallel** → worth it. Spaces stop tasks from fighting.
-- **Just scraping public pages** → not worth it. A simpler scraper is cheaper.
-- **Needs unattended server running** → wrong tool. This design assumes your browser and a human nearby.
-
-## One unresolved detail
-
-Platform support is unclear in public sources: some say macOS first with Windows planned, others say both are supported. I can't verify this for you — check the official site before investing time.
+- Work sits behind logins → worth it. That's what this design does best.
+- You manage several accounts on the same site → worth it. That's exactly what Profiles are for.
+- Just scraping public pages → not worth it. A simple scraper is cheaper.
+- Needs unattended server running → wrong tool. It assumes you're nearby to take over.
 
 ---
 
-*Interface screenshots come from the author's own EGO setup (December 2026) and illustrate feature structure only — not an independent performance review. Tool capabilities change quickly; verify against current official documentation before use.*
+*Feature descriptions based on ego(lite)'s official Product Introduction and Multiple Profiles docs (December 2026). Screenshots are from the author's own setup — not an independent performance review. Check official documentation before use.*
