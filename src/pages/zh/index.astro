@@ -10,8 +10,8 @@ const latest = sorted.filter((a) => a.slug !== pinned?.slug).slice(0, 6)
 const pillars = [
   {
     icon: NotebookPen,
-    title: '每日心得',
-    desc: '每天浏览、学习、想一件事。听来的道理标注来源，验证过的才写成结论。',
+    title: '心得沉淀',
+    desc: '日记心得发在平台上，这里只收沉淀下来的：验证过的道理，才写成结论。',
   },
   {
     icon: FlaskConical,
@@ -25,7 +25,7 @@ const pillars = [
   },
 ]
 ---
-<Layout title="Toolisme 中文 — 中年转型，公开开发" description="一个中年转型的人，公开用 AI 开发产品：每日心得、浏览器自动化实测、苏格拉底式问话应用「爱问」。只写自己做过和正在做的事。" lang="zh-CN">
+<Layout title="Toolisme 中文 — 中年转型，公开开发" description="一个中年转型的人，公开用 AI 开发产品：心得沉淀、浏览器自动化实测、苏格拉底式问话应用「爱问」。只写自己做过和正在做的事。" lang="zh-CN">
 
 <section class="relative overflow-hidden bg-white dark:bg-ink-950">
   <div class="absolute inset-0 bg-grid mask-fade-b opacity-50"></div>
@@ -33,7 +33,7 @@ const pillars = [
     <p class="eyebrow">Toolisme 中文 · OpenBuild</p>
     <h1 class="mt-2 max-w-3xl font-serif text-4xl font-medium tracking-tight text-ink-900 text-balance dark:text-ink-100 sm:text-5xl">AI 是杠杆，先把支点搭出来。</h1>
     <p class="mt-4 max-w-2xl text-lg leading-relaxed text-ink-600 text-pretty dark:text-ink-300">
-      中年转型，学 AI 一年多。以前写没用过的工具评测，现在放下了——这里公开记录自己动手做的事：开发应用、做自动化、每天写一篇心得。
+      中年转型，学 AI 一年多。工具还是工具，只是换了写法——这里公开记录自己动手做的事：开发应用、做自动化、把心得沉淀下来。
     </p>
     <div class="mt-6 flex flex-wrap items-center gap-3">
       {pinned && (
@@ -62,18 +62,18 @@ const pillars = [
     <div class="card-hover p-6">
       <div class="flex items-center justify-between gap-3">
         <h2 class="font-serif text-lg font-medium text-ink-900 dark:text-ink-100">爱问 · 苏格拉底式问话</h2>
-        <span class="shrink-0 rounded-full bg-amber-400 px-2.5 py-0.5 text-xs font-bold text-ink-950">种子用户招募中</span>
+        <span class="shrink-0 rounded-full bg-amber-400 px-2.5 py-0.5 text-xs font-bold text-ink-950">内测筹备中</span>
       </div>
-      <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">第一个应用：不直接给答案，用提问帮人把问题想清楚。调试数月，正在准备发布。</p>
-      <a href="/contact" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400">想做种子用户，联系我<ArrowRight class="h-4 w-4" /></a>
+      <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">第一个应用：不直接给答案，用提问帮人把问题想清楚。做了几个月，细节先留着，做好了在这里首发。</p>
+      <a href="/contact" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400">有兴趣，联系我<ArrowRight class="h-4 w-4" /></a>
     </div>
     <div class="card-hover p-6">
       <div class="flex items-center justify-between gap-3">
-        <h2 class="font-serif text-lg font-medium text-ink-900 dark:text-ink-100">陪跑</h2>
-        <span class="shrink-0 rounded-full bg-ink-100 px-2.5 py-0.5 text-xs font-semibold text-ink-600 dark:bg-ink-800 dark:text-ink-300">收费</span>
+        <h2 class="font-serif text-lg font-medium text-ink-900 dark:text-ink-100">同行交流</h2>
+        <span class="shrink-0 rounded-full bg-ink-100 px-2.5 py-0.5 text-xs font-semibold text-ink-600 dark:bg-ink-800 dark:text-ink-300">浏览器自动化 · 海外网络</span>
       </div>
-      <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">浏览器自动化、海外网络环境配置——陪着把环境搭起来、把流程跑通，卡住一起排障。</p>
-      <a href="/contact" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400"><Handshake class="h-4 w-4" />聊聊你的情况<ArrowRight class="h-4 w-4" /></a>
+      <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">浏览器自动化和海外网络环境，是我每天真正在用的两件事。同行有卡住的地方，可以聊聊。</p>
+      <a href="/contact" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400"><Handshake class="h-4 w-4" />聊聊<ArrowRight class="h-4 w-4" /></a>
     </div>
   </div>
 </section>

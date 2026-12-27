@@ -10,8 +10,8 @@ const rest = sorted.filter((a) => a.slug !== pinned?.slug)
 const pillars = [
   {
     icon: NotebookPen,
-    title: '每日心得',
-    desc: '每天浏览、学习、想一件事。听来的道理标注来源，自己验证过的才写成结论。',
+    title: '心得沉淀',
+    desc: '日记心得发在平台上，这里只收沉淀下来的：验证过的道理，才写成结论。',
   },
   {
     icon: FlaskConical,
@@ -28,8 +28,8 @@ const pillars = [
 const building = [
   {
     name: '爱问 · 苏格拉底式问话',
-    status: '种子用户招募中',
-    desc: '不直接给答案，用提问帮人把问题想清楚。调试数月，正在准备发布，用真实反馈决定下一步。',
+    status: '内测筹备中',
+    desc: '不直接给答案，用提问帮人把问题想清楚。做了几个月，细节先留着，做好了在这里首发。',
   },
   {
     name: '微信小程序',
@@ -38,7 +38,7 @@ const building = [
   },
 ]
 ---
-<Layout title="独立开发者的 AI 自动化 — Toolisme 中文" description="中年转型，公开开发：每日心得、浏览器自动化实测、苏格拉底式问话应用「爱问」的开发日志。只写自己做过和正在做的事。" lang="zh-CN">
+<Layout title="独立开发者的 AI 自动化 — Toolisme 中文" description="中年转型，公开开发：心得沉淀、浏览器自动化实测、苏格拉底式问话应用「爱问」的开发日志。只写自己做过和正在做的事。" lang="zh-CN">
 
 <section class="relative overflow-hidden bg-white dark:bg-ink-950">
   <div class="absolute inset-0 bg-grid mask-fade-b opacity-50"></div>
@@ -46,13 +46,13 @@ const building = [
     <p class="eyebrow">OpenBuild · 公开开发</p>
     <h1 class="mt-2 max-w-3xl font-serif text-4xl font-medium tracking-tight text-ink-900 text-balance dark:text-ink-100 sm:text-5xl">独立开发者的 AI 自动化</h1>
     <p class="mt-4 max-w-2xl text-lg leading-relaxed text-ink-600 text-pretty dark:text-ink-300">
-      中年转型，学 AI 一年多。以前写没用过的工具评测，现在放下了——这里只记录自己动手做的事：每天一篇心得、真实任务实测、正在开发的应用。
+      中年转型，学 AI 一年多。工具还是工具，只是换了写法——这里只记录自己动手做的事：心得沉淀、真实任务实测、正在开发的应用。
     </p>
     <div class="mt-6 flex flex-wrap items-center gap-3">
       {pinned && (
         <a href={`/zh/aiauto/${pinned.slug}`} class="btn-primary">先读转折宣言<ArrowRight class="h-4 w-4" /></a>
       )}
-      <a href="/contact" class="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400 dark:hover:text-accent-300"><Handshake class="h-4 w-4" />陪跑与种子用户，联系我</a>
+      <a href="/contact" class="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400 dark:hover:text-accent-300"><Handshake class="h-4 w-4" />同行交流，联系我</a>
       <a href="/aiauto" class="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-500 hover:text-ink-800 dark:text-ink-400 dark:hover:text-ink-200"><Languages class="h-4 w-4" />English</a>
     </div>
   </div>
@@ -123,8 +123,8 @@ const building = [
 <section class="border-t border-ink-200/70 bg-white py-14 dark:border-ink-700/70 dark:bg-ink-950">
   <div class="container-page flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
     <div class="max-w-2xl">
-      <h2 class="font-serif text-2xl font-medium text-ink-900 dark:text-ink-100">陪跑：把环境搭起来，把流程跑通</h2>
-      <p class="mt-2 leading-relaxed text-ink-600 dark:text-ink-300">浏览器自动化、海外网络环境配置——我真正在用的两件事。不是卖录播课，是陪着做完，卡住一起排障。</p>
+      <h2 class="font-serif text-2xl font-medium text-ink-900 dark:text-ink-100">同行交流</h2>
+      <p class="mt-2 leading-relaxed text-ink-600 dark:text-ink-300">浏览器自动化和海外网络环境，是我每天真正在用的两件事。同行有卡住的地方，可以聊聊。</p>
     </div>
     <a href="/contact" class="btn-primary shrink-0">联系我<ArrowRight class="h-4 w-4" /></a>
   </div>
