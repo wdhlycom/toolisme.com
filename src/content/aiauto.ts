@@ -8,8 +8,10 @@ export interface AiAutoArticleFrontmatter {
   summary: string
   date: string
   readTime: number
-  /** Author display name. Defaults to the editor-in-chief (Roamer Hu) when omitted. */
+  /** Author display name. Defaults to Roamer Hu when omitted. */
   author?: string
+  /** Pinned articles render as the featured card at the top of /zh/aiauto. */
+  pinned?: boolean
 }
 
 export interface AiAutoArticle extends AiAutoArticleFrontmatter {
@@ -33,6 +35,7 @@ function parseFrontmatter(raw: string): AiAutoArticle {
     date: frontmatter.date ?? '',
     readTime: frontmatter.readTime ?? 5,
     author: frontmatter.author ?? 'Roamer Hu',
+    pinned: frontmatter.pinned ?? false,
     markdownBody: match[2],
   }
 }

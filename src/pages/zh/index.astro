@@ -1,55 +1,90 @@
 ---
-import { Clock, ArrowRight, Workflow, ShieldCheck, Languages } from 'lucide-react'
+import { Clock, ArrowRight, Pin, NotebookPen, FlaskConical, Hammer, Handshake, Languages } from 'lucide-react'
 import { aiautoArticles } from '@/content/aiauto'
-import { vpnArticles } from '@/content/vpn'
 import Layout from '@/layouts/Layout.astro'
 
-const ai = [...aiautoArticles].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).slice(0, 6)
-const vpn = [...vpnArticles].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).slice(0, 6)
----
+const sorted = [...aiautoArticles].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+const pinned = sorted.find((a) => a.pinned)
+const latest = sorted.filter((a) => a.slug !== pinned?.slug).slice(0, 6)
 
-<Layout title="Toolisme 中文 — 实测与工作流" description="Toolisme 的中文内容：AI 自动化实战、VPN 与机场的真实排障。写给独立开发者、小团队和出境旅行者。" lang="zh-CN">
+const pillars = [
+  {
+    icon: NotebookPen,
+    title: '每日心得',
+    desc: '每天浏览、学习、想一件事。听来的道理标注来源，验证过的才写成结论。',
+  },
+  {
+    icon: FlaskConical,
+    title: '实测记录',
+    desc: '浏览器自动化与海外网络环境的真实任务：耗时、花费、卡点、结果。',
+  },
+  {
+    icon: Hammer,
+    title: '开发日志',
+    desc: '苏格拉底式问话应用「爱问」与微信小程序的公开开发过程。',
+  },
+]
+---
+<Layout title="Toolisme 中文 — 中年转型，公开开发" description="一个中年转型的人，公开用 AI 开发产品：每日心得、浏览器自动化实测、苏格拉底式问话应用「爱问」。只写自己做过和正在做的事。" lang="zh-CN">
 
 <section class="relative overflow-hidden bg-white dark:bg-ink-950">
   <div class="absolute inset-0 bg-grid mask-fade-b opacity-50"></div>
-  <div class="container-page relative py-14">
-    <p class="eyebrow">Toolisme 中文</p>
-    <h1 class="mt-2 font-serif text-4xl font-medium tracking-tight text-ink-900 sm:text-5xl">少踩坑，多做事。</h1>
+  <div class="container-page relative py-14 sm:py-20">
+    <p class="eyebrow">Toolisme 中文 · OpenBuild</p>
+    <h1 class="mt-2 max-w-3xl font-serif text-4xl font-medium tracking-tight text-ink-900 text-balance dark:text-ink-100 sm:text-5xl">AI 是杠杆，先把支点搭出来。</h1>
     <p class="mt-4 max-w-2xl text-lg leading-relaxed text-ink-600 text-pretty dark:text-ink-300">
-      这里只写两件事：怎么让 AI 真的帮你把活干完，以及网络工具在真实环境里到底能不能用。都是我自己上手过、把过程记下来的东西，不是参数罗列。
+      中年转型，学 AI 一年多。以前写没用过的工具评测，现在放下了——这里公开记录自己动手做的事：开发应用、做自动化、每天写一篇心得。
     </p>
-    <a href="/" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400 dark:hover:text-accent-300"><Languages class="h-4 w-4" />English site</a>
+    <div class="mt-6 flex flex-wrap items-center gap-3">
+      {pinned && (
+        <a href={`/zh/aiauto/${pinned.slug}`} class="btn-primary"><Pin class="h-4 w-4" />转折宣言</a>
+      )}
+      <a href="/zh/aiauto" class="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400 dark:hover:text-accent-300">独立开发者的 AI 自动化<ArrowRight class="h-4 w-4" /></a>
+      <a href="/" class="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-500 hover:text-ink-800 dark:text-ink-400 dark:hover:text-ink-200"><Languages class="h-4 w-4" />English site</a>
+    </div>
   </div>
 </section>
 
 <section class="container-page pb-12">
-  <div class="grid gap-4 sm:grid-cols-2">
-    <a href="/zh/aiauto" class="card-hover group flex items-start gap-4 p-6">
-      <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-ink-950"><Workflow class="h-5 w-5" /></span>
-      <div>
-        <h2 class="font-serif text-lg font-medium text-ink-900 group-hover:text-accent-700 dark:text-ink-100">AI 自动化</h2>
-        <p class="mt-1 text-sm leading-relaxed text-ink-600 dark:text-ink-300">工作流结构、上手配方，以及我自己在用的工具笔记。</p>
-      </div>
-      <ArrowRight class="ml-auto mt-1 h-4 w-4 shrink-0 text-ink-400 transition-transform group-hover:translate-x-0.5" />
-    </a>
-    <a href="/zh/vpn" class="card-hover group flex items-start gap-4 p-6">
-      <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-ink-950"><ShieldCheck class="h-5 w-5" /></span>
-      <div>
-        <h2 class="font-serif text-lg font-medium text-ink-900 group-hover:text-accent-700 dark:text-ink-100">VPN 与机场</h2>
-        <p class="mt-1 text-sm leading-relaxed text-ink-600 dark:text-ink-300">出境准备、节点排障，以及哪些是营销话术。</p>
-      </div>
-      <ArrowRight class="ml-auto mt-1 h-4 w-4 shrink-0 text-ink-400 transition-transform group-hover:translate-x-0.5" />
-    </a>
+  <div class="grid gap-4 sm:grid-cols-3">
+    {pillars.map((pillar) => (
+      <a href="/zh/aiauto" class="card-hover group p-6">
+        <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400 text-ink-950"><pillar.icon class="h-5 w-5" /></span>
+        <h2 class="mt-4 font-serif text-lg font-medium text-ink-900 group-hover:text-accent-700 dark:text-ink-100">{pillar.title}</h2>
+        <p class="mt-1 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{pillar.desc}</p>
+      </a>
+    ))}
   </div>
 </section>
 
-<section class="container-page pb-10">
+<section class="container-page pb-12">
+  <div class="grid gap-5 sm:grid-cols-2">
+    <div class="card-hover p-6">
+      <div class="flex items-center justify-between gap-3">
+        <h2 class="font-serif text-lg font-medium text-ink-900 dark:text-ink-100">爱问 · 苏格拉底式问话</h2>
+        <span class="shrink-0 rounded-full bg-amber-400 px-2.5 py-0.5 text-xs font-bold text-ink-950">种子用户招募中</span>
+      </div>
+      <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">第一个应用：不直接给答案，用提问帮人把问题想清楚。调试数月，正在准备发布。</p>
+      <a href="/contact" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400">想做种子用户，联系我<ArrowRight class="h-4 w-4" /></a>
+    </div>
+    <div class="card-hover p-6">
+      <div class="flex items-center justify-between gap-3">
+        <h2 class="font-serif text-lg font-medium text-ink-900 dark:text-ink-100">陪跑</h2>
+        <span class="shrink-0 rounded-full bg-ink-100 px-2.5 py-0.5 text-xs font-semibold text-ink-600 dark:bg-ink-800 dark:text-ink-300">收费</span>
+      </div>
+      <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">浏览器自动化、海外网络环境配置——陪着把环境搭起来、把流程跑通，卡住一起排障。</p>
+      <a href="/contact" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400"><Handshake class="h-4 w-4" />聊聊你的情况<ArrowRight class="h-4 w-4" /></a>
+    </div>
+  </div>
+</section>
+
+<section class="container-page pb-16">
   <div class="mb-4 flex items-baseline justify-between">
-    <h2 class="font-serif text-2xl font-medium text-ink-900 dark:text-ink-100">最近的 AI 自动化文章</h2>
+    <h2 class="font-serif text-2xl font-medium text-ink-900 dark:text-ink-100">最近的文章</h2>
     <a href="/zh/aiauto" class="inline-flex items-center gap-1 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400">全部<ArrowRight class="h-3.5 w-3.5" /></a>
   </div>
   <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-    {ai.map((article) => (
+    {latest.map((article) => (
       <a href={`/zh/aiauto/${article.slug}`} class="card-hover group flex flex-col p-6">
         <h3 class="font-serif text-lg font-medium tracking-tight text-ink-900 group-hover:text-accent-700 dark:text-ink-100">{article.title}</h3>
         <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-600 line-clamp-3 dark:text-ink-300">{article.summary}</p>
@@ -57,22 +92,9 @@ const vpn = [...vpnArticles].sort((a, b) => new Date(b.date).getTime() - new Dat
       </a>
     ))}
   </div>
-</section>
-
-<section class="container-page pb-20">
-  <div class="mb-4 flex items-baseline justify-between">
-    <h2 class="font-serif text-2xl font-medium text-ink-900 dark:text-ink-100">最近的 VPN 文章</h2>
-    <a href="/zh/vpn" class="inline-flex items-center gap-1 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400">全部<ArrowRight class="h-3.5 w-3.5" /></a>
-  </div>
-  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-    {vpn.map((article) => (
-      <a href={`/zh/vpn/${article.slug}`} class="card-hover group flex flex-col p-6">
-        <h3 class="font-serif text-lg font-medium tracking-tight text-ink-900 group-hover:text-accent-700 dark:text-ink-100">{article.title}</h3>
-        <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-600 line-clamp-3 dark:text-ink-300">{article.summary}</p>
-        <span class="mt-4 flex items-center gap-1 text-xs font-medium text-ink-400"><Clock class="h-3.5 w-3.5" />{article.readTime} 分钟阅读</span>
-      </a>
-    ))}
-  </div>
+  <p class="mt-8 text-sm text-ink-400 dark:text-ink-500">
+    旧栏目已暂停更新：<a href="/zh/vpn" class="underline underline-offset-2 hover:text-ink-700 dark:hover:text-ink-300">VPN 与机场（存档）</a> · <a href="/reviews" class="underline underline-offset-2 hover:text-ink-700 dark:hover:text-ink-300">英文工具评测（存档）</a>
+  </p>
 </section>
 
 </Layout>

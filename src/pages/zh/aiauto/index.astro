@@ -1,47 +1,133 @@
 ---
-import { Clock, ArrowRight, Workflow, Languages } from 'lucide-react'
+import { Clock, ArrowRight, Pin, NotebookPen, FlaskConical, Hammer, Handshake, Languages } from 'lucide-react'
 import { aiautoArticles } from '@/content/aiauto'
 import Layout from '@/layouts/Layout.astro'
 
 const sorted = [...aiautoArticles].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
----
-<Layout title="AI 自动化 — Toolisme" description="面向独立开发者和小团队的实际 AI 自动化——工作流结构、上手配方，以及我们自己开发并使用的工具。" lang="zh-CN">
+const pinned = sorted.find((a) => a.pinned)
+const rest = sorted.filter((a) => a.slug !== pinned?.slug)
 
-<section class="bg-white dark:bg-ink-950">
-  <div class="container-page py-14">
-    <p class="eyebrow">AI 自动化</p>
-    <h1 class="mt-2 font-serif text-4xl font-medium tracking-tight text-ink-900 sm:text-5xl">写给独立开发者的 AI 自动化</h1>
-    <p class="mt-3 max-w-2xl text-lg leading-relaxed text-ink-600 text-pretty dark:text-ink-300">
-      不需要开发团队，不需要企业预算——只有实用的 AI 工作流结构、上手配方，以及我们自己搭建并用来运营这个站点的工具的真实记录。
+const pillars = [
+  {
+    icon: NotebookPen,
+    title: '每日心得',
+    desc: '每天浏览、学习、想一件事。听来的道理标注来源，自己验证过的才写成结论。',
+  },
+  {
+    icon: FlaskConical,
+    title: '实测记录',
+    desc: '浏览器自动化与海外网络环境的真实任务：耗时、花费、卡点、结果，有截图有数字。',
+  },
+  {
+    icon: Hammer,
+    title: '开发日志',
+    desc: '苏格拉底式问话应用「爱问」和微信小程序的公开开发过程，包括推倒重来的部分。',
+  },
+]
+
+const building = [
+  {
+    name: '爱问 · 苏格拉底式问话',
+    status: '种子用户招募中',
+    desc: '不直接给答案，用提问帮人把问题想清楚。调试数月，正在准备发布，用真实反馈决定下一步。',
+  },
+  {
+    name: '微信小程序',
+    status: '规划中',
+    desc: '体量小、离用户近、能快速验证。先做能完整交付的小东西，进展记在开发日志里。',
+  },
+]
+---
+<Layout title="独立开发者的 AI 自动化 — Toolisme 中文" description="中年转型，公开开发：每日心得、浏览器自动化实测、苏格拉底式问话应用「爱问」的开发日志。只写自己做过和正在做的事。" lang="zh-CN">
+
+<section class="relative overflow-hidden bg-white dark:bg-ink-950">
+  <div class="absolute inset-0 bg-grid mask-fade-b opacity-50"></div>
+  <div class="container-page relative py-14 sm:py-20">
+    <p class="eyebrow">OpenBuild · 公开开发</p>
+    <h1 class="mt-2 max-w-3xl font-serif text-4xl font-medium tracking-tight text-ink-900 text-balance dark:text-ink-100 sm:text-5xl">独立开发者的 AI 自动化</h1>
+    <p class="mt-4 max-w-2xl text-lg leading-relaxed text-ink-600 text-pretty dark:text-ink-300">
+      中年转型，学 AI 一年多。以前写没用过的工具评测，现在放下了——这里只记录自己动手做的事：每天一篇心得、真实任务实测、正在开发的应用。
     </p>
-    <a href="/aiauto" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400 dark:hover:text-accent-300"><Languages class="h-4 w-4" />English</a>
+    <div class="mt-6 flex flex-wrap items-center gap-3">
+      {pinned && (
+        <a href={`/zh/aiauto/${pinned.slug}`} class="btn-primary">先读转折宣言<ArrowRight class="h-4 w-4" /></a>
+      )}
+      <a href="/contact" class="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-700 hover:text-accent-900 dark:text-accent-400 dark:hover:text-accent-300"><Handshake class="h-4 w-4" />陪跑与种子用户，联系我</a>
+      <a href="/aiauto" class="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-500 hover:text-ink-800 dark:text-ink-400 dark:hover:text-ink-200"><Languages class="h-4 w-4" />English</a>
+    </div>
+  </div>
+</section>
+
+<section class="container-page pb-12">
+  <div class="grid gap-4 sm:grid-cols-3">
+    {pillars.map((pillar) => (
+      <div class="card-hover p-6">
+        <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400 text-ink-950"><pillar.icon class="h-5 w-5" /></span>
+        <h2 class="mt-4 font-serif text-lg font-medium text-ink-900 dark:text-ink-100">{pillar.title}</h2>
+        <p class="mt-1 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{pillar.desc}</p>
+      </div>
+    ))}
+  </div>
+</section>
+
+{pinned && (
+  <section class="container-page pb-12">
+    <a href={`/zh/aiauto/${pinned.slug}`} class="group block overflow-hidden rounded-3xl border-2 border-amber-400/70 bg-amber-50 p-7 transition-shadow hover:shadow-lg dark:bg-amber-950/20 sm:p-9">
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3 py-1 text-xs font-bold text-ink-950"><Pin class="h-3.5 w-3.5" />置顶 · 转折宣言</span>
+      <h2 class="mt-4 max-w-3xl font-serif text-2xl font-medium tracking-tight text-ink-900 text-balance group-hover:text-accent-700 dark:text-ink-100 sm:text-3xl">{pinned.title}</h2>
+      <p class="mt-3 max-w-3xl leading-relaxed text-ink-600 dark:text-ink-300">{pinned.summary}</p>
+      <span class="mt-5 flex items-center gap-4 text-sm font-semibold text-accent-700 dark:text-accent-400">
+        <span class="inline-flex items-center gap-1">阅读全文<ArrowRight class="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+        <span class="inline-flex items-center gap-1 font-medium text-ink-400"><Clock class="h-3.5 w-3.5" />{pinned.readTime} 分钟阅读</span>
+      </span>
+    </a>
+  </section>
+)}
+
+<section class="container-page pb-12">
+  <h2 class="font-serif text-2xl font-medium text-ink-900 dark:text-ink-100">正在开发</h2>
+  <div class="mt-5 grid gap-5 sm:grid-cols-2">
+    {building.map((item) => (
+      <div class="card-hover p-6">
+        <div class="flex items-center justify-between gap-3">
+          <h3 class="font-serif text-lg font-medium text-ink-900 dark:text-ink-100">{item.name}</h3>
+          <span class="shrink-0 rounded-full bg-ink-100 px-2.5 py-0.5 text-xs font-semibold text-ink-600 dark:bg-ink-800 dark:text-ink-300">{item.status}</span>
+        </div>
+        <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">{item.desc}</p>
+      </div>
+    ))}
   </div>
 </section>
 
 <section class="container-page pb-20">
-  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-    {sorted.map((article) => (
+  <h2 class="font-serif text-2xl font-medium text-ink-900 dark:text-ink-100">全部文章</h2>
+  <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    {rest.map((article) => (
       <a href={`/zh/aiauto/${article.slug}`} class="card-hover group flex flex-col p-6">
         <div class="flex flex-wrap gap-1.5">
           {article.tags.map((tag) => (
             <span class="rounded-full bg-ink-100 px-2.5 py-0.5 text-xs font-semibold text-ink-600 dark:bg-ink-800 dark:text-ink-300">{tag}</span>
           ))}
         </div>
-        <h2 class="mt-3 font-serif text-lg font-medium tracking-tight text-ink-900 group-hover:text-accent-700 dark:text-ink-100 dark:group-hover:text-accent-400">{article.title}</h2>
+        <h3 class="mt-3 font-serif text-lg font-medium tracking-tight text-ink-900 group-hover:text-accent-700 dark:text-ink-100 dark:group-hover:text-accent-400">{article.title}</h3>
         <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-600 line-clamp-3 dark:text-ink-300">{article.summary}</p>
         <div class="mt-5 flex items-center justify-between border-t border-ink-100 pt-4 dark:border-ink-800">
           <span class="flex items-center gap-1 text-xs font-medium text-ink-400 dark:text-ink-500"><Clock class="h-3.5 w-3.5" />{article.readTime} 分钟阅读</span>
-          <span class="inline-flex items-center gap-1 text-sm font-semibold text-accent-700 group-hover:text-accent-900 dark:text-accent-400 dark:group-hover:text-accent-300">阅读全文<ArrowRight class="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+          <span class="text-xs font-medium text-ink-400 dark:text-ink-500">{new Date(article.date).toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
         </div>
       </a>
     ))}
   </div>
-  {sorted.length === 0 && (
-    <div class="flex flex-col items-center gap-3 py-16 text-center">
-      <Workflow class="h-10 w-10 text-ink-300" />
-      <p class="text-ink-500 dark:text-ink-400">第一篇自动化指南正在工作台上，敬请期待。</p>
+</section>
+
+<section class="border-t border-ink-200/70 bg-white py-14 dark:border-ink-700/70 dark:bg-ink-950">
+  <div class="container-page flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+    <div class="max-w-2xl">
+      <h2 class="font-serif text-2xl font-medium text-ink-900 dark:text-ink-100">陪跑：把环境搭起来，把流程跑通</h2>
+      <p class="mt-2 leading-relaxed text-ink-600 dark:text-ink-300">浏览器自动化、海外网络环境配置——我真正在用的两件事。不是卖录播课，是陪着做完，卡住一起排障。</p>
     </div>
-  )}
+    <a href="/contact" class="btn-primary shrink-0">联系我<ArrowRight class="h-4 w-4" /></a>
+  </div>
 </section>
 
 </Layout>

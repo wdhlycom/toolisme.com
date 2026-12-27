@@ -182,20 +182,20 @@ export const authorDetails: AuthorDetail[] = [
   {
     slug: 'roamer',
     name: 'Roamer Hu',
-    role: 'Founder & Editor-in-Chief',
+    role: '中年转型 · 独立开发者（公开开发中）',
     location: 'Remote',
     avatar: '/avatars/holive.jpg',
     about:
-      "Roamer Hu is the founder and editor of Toolisme. He built the site to spare other teams the trial-and-error of choosing software. Every guide, comparison, and checklist on Toolisme is researched, written, and checked by him.",
-    expertise: ['SaaS selection', 'productivity tools', 'research methodology', 'affiliate transparency'],
+      "中年转型，学 AI 一年多，现在公开用 AI 开发产品：苏格拉底式问话应用「爱问」、微信小程序，和每天一篇的实测记录。只写自己做过和正在做的事。",
+    expertise: ['AI 浏览器自动化', '海外网络环境配置', '大模型对话应用', '独立开发 OpenBuild'],
     howIWork:
-      "I research every tool through official documentation, published pricing, and sourced user reports from public reviews and communities — and I say which source backs each claim. Every piece on Toolisme goes through me before it goes live.",
+      "只写自己上手做过、正在做的事：任务、工具、耗时、花费、卡点和结果都记下来。听来的道理会标注来源，验证过才写成结论。",
     sameAs: ['https://x.com/RoamerHu', 'https://medium.com/@toolisme.com'],
     socials: [
       { label: 'X', url: 'https://x.com/RoamerHu' },
       { label: 'Medium', url: 'https://medium.com/@toolisme.com' },
     ],
-    disclosure: 'Content on Toolisme is written and checked by Roamer Hu. See our Affiliate Disclosure.',
+    disclosure: '本站内容为作者本人实测与开发记录；旧的联盟评测已停止更新，见 Affiliate Disclosure。',
   },
 ]
 
@@ -206,8 +206,8 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Roamer Hu',
     slug: 'roamer',
-    role: 'Founder & Editor-in-Chief',
-    bio: "Roamer Hu is the founder and editor of Toolisme. He built the site to spare other teams the trial-and-error of choosing software. Every guide, comparison, and checklist on Toolisme is researched, written, and checked by him.",
+    role: '中年转型 · 独立开发者（公开开发中）',
+    bio: "中年转型，学 AI 一年多，现在公开用 AI 开发产品：苏格拉底式问话应用「爱问」、微信小程序，和每天一篇的实测记录。只写自己做过和正在做的事。",
     location: 'Remote',
     initials: 'RH',
     accentClass: 'bg-accent-100 text-accent-800',

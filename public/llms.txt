@@ -33,3 +33,9 @@
 - [How to Choose a Mechanical Keyboard](https://toolisme.com/guides/how-to-choose-a-mechanical-keyboard)
 - [Remote Workstation Hardware Guide](https://toolisme.com/guides/remote-workstation-hardware-guide)
 - [Creator Nomad Security Guide](https://toolisme.com/guides/creator-nomad-security-guide)
+
+## 中文 · OpenBuild（2026-12 起主线）
+
+- [Toolisme 中文](https://toolisme.com/zh): 中年转型，公开开发。每日心得、实测记录、开发日志。
+- [独立开发者的 AI 自动化](https://toolisme.com/zh/aiauto): 板块主页，含置顶转折宣言、正在开发的应用与陪跑入口。
+- [转折宣言：AI 是杠杆，但先得有支点](https://toolisme.com/zh/aiauto/ai-leverage-needs-a-fulcrum-2026): 放下未实测的联盟评测与 VPN 红海赛道，公开搭建第一个支点——苏格拉底式问话应用「爱问」。
